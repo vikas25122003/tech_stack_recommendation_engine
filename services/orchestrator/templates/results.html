@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendation Results</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #555;
+            margin: 20px 0 10px;
+            font-size: 1.3em;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .tech-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+        
+        .tech-value {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        
+        .confidence-bar {
+            background: #e0e0e0;
+            height: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        
+        .confidence-fill {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            transition: width 1s ease-in-out;
+        }
+        
+        .explanation {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .alternatives {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .alternative-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .alternative-source {
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        button {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+        
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+        
+        .rating-section {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .stars {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        .star {
+            font-size: 2em;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .star:hover, .star.active {
+            color: #ffd700;
+            transform: scale(1.2);
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+            margin: 5px;
+        }
+        
+        .badge-success {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .badge-warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+        
+        .badge-info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+        
+        .sources {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .tech-stack {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🎯 Your Tech Stack Recommendation</h1>
+            
+            <div id="results-content">
+                <p>Loading results...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Get recommendation from sessionStorage
+        const recommendationData = sessionStorage.getItem('recommendation');
+        
+        if (!recommendationData) {
+            document.getElementById('results-content').innerHTML = `
+                <p>No recommendation found. Please <a href="/">go back</a> and submit the form.</p>
+            `;
+        } else {
+            const data = JSON.parse(recommendationData);
+            displayResults(data);
+        }
+        
+        function displayResults(data) {
+            const final = data.final_recommendation || {};
+            const primary = final.primary_recommendation || {};
+            const confidence = final.confidence || 0.7;
+            const explanation = final.explanation || 'No explanation available';
+            const alternatives = final.alternatives || [];
+            const successScore = final.success_score || 70;
+            
+            let html = `
+                <h2>Recommended Tech Stack</h2>
+                
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <div class="tech-label">Backend</div>
+                        <div class="tech-value">${primary.backend || 'N/A'}</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-label">Frontend</div>
+                        <div class="tech-value">${primary.frontend || 'N/A'}</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-label">Database</div>
+                        <div class="tech-value">${primary.database || 'N/A'}</div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-label">Deployment</div>
+                        <div class="tech-value">${primary.deployment || 'N/A'}</div>
+                    </div>
+                </div>
+                
+                <h3>Confidence Level</h3>
+                <div class="confidence-bar">
+                    <div class="confidence-fill" style="width: ${confidence * 100}%">
+                        ${(confidence * 100).toFixed(1)}%
+                    </div>
+                </div>
+                
+                <h3>Success Prediction</h3>
+                <div class="confidence-bar">
+                    <div class="confidence-fill" style="width: ${successScore}%">
+                        ${successScore.toFixed(1)}/100
+                    </div>
+                </div>
+                
+                <h3>AI Reasoning Sources</h3>
+                <div class="sources">
+                    ${final.reasoning_sources?.prolog ? '<span class="badge badge-info">✓ Prolog Logic</span>' : ''}
+                    ${final.reasoning_sources?.ml ? '<span class="badge badge-success">✓ Machine Learning</span>' : ''}
+                    ${final.reasoning_sources?.rl ? '<span class="badge badge-warning">✓ Reinforcement Learning</span>' : ''}
+                </div>
+                
+                <h3>Detailed Explanation</h3>
+                <div class="explanation">
+                    ${explanation.replace(/\n/g, '<br>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}
+                </div>
+            `;
+            
+            if (alternatives && alternatives.length > 0) {
+                html += `
+                    <h3>Alternative Recommendations</h3>
+                    <div class="alternatives">
+                `;
+                
+                alternatives.forEach(alt => {
+                    html += `
+                        <div class="alternative-card">
+                            <div class="alternative-source">${alt.source}</div>
+                            <p><strong>Backend:</strong> ${alt.stack.backend}</p>
+                            <p><strong>Frontend:</strong> ${alt.stack.frontend}</p>
+                            <p><strong>Database:</strong> ${alt.stack.database}</p>
+                            <p><strong>Deployment:</strong> ${alt.stack.deployment}</p>
+                        </div>
+                    `;
+                });
+                
+                html += '</div>';
+            }
+            
+            html += `
+                <div class="rating-section">
+                    <h3>Rate This Recommendation</h3>
+                    <p>Your feedback helps our AI learn and improve!</p>
+                    <div class="stars" id="rating-stars">
+                        <span class="star" data-rating="1">☆</span>
+                        <span class="star" data-rating="2">☆</span>
+                        <span class="star" data-rating="3">☆</span>
+                        <span class="star" data-rating="4">☆</span>
+                        <span class="star" data-rating="5">☆</span>
+                    </div>
+                    <p id="rating-message"></p>
+                </div>
+                
+                <div class="button-group">
+                    <button class="btn-primary" onclick="window.location.href='/'">New Recommendation</button>
+                    <button class="btn-secondary" onclick="window.print()">Print Results</button>
+                </div>
+            `;
+            
+            document.getElementById('results-content').innerHTML = html;
+            
+            // Add rating functionality
+            setupRating(data);
+        }
+        
+        function setupRating(data) {
+            const stars = document.querySelectorAll('.star');
+            let selectedRating = 0;
+            
+            stars.forEach(star => {
+                star.addEventListener('click', async function() {
+                    selectedRating = parseInt(this.dataset.rating);
+                    
+                    // Update stars
+                    stars.forEach((s, index) => {
+                        if (index < selectedRating) {
+                            s.textContent = '★';
+                            s.classList.add('active');
+                        } else {
+                            s.textContent = '☆';
+                            s.classList.remove('active');
+                        }
+                    });
+                    
+                    // Submit feedback
+                    try {
+                        const response = await fetch('/feedback', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json'
+                            },
+                            body: JSON.stringify({
+                                project_requirements: data.input,
+                                action: 0, // This would need to be tracked properly
+                                user_rating: selectedRating
+                            })
+                        });
+                        
+                        if (response.ok) {
+                            document.getElementById('rating-message').innerHTML = 
+                                '<strong style="color: green;">Thank you! Your feedback has been recorded.</strong>';
+                        }
+                    } catch (error) {
+                        console.error('Error submitting feedback:', error);
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>

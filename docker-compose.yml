@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  prolog-service:
+    build: ./services/prolog-service
+    container_name: tech-stack-prolog
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./services/prolog-service:/app
+    networks:
+      - tech-stack-network
+    restart: unless-stopped
+
+  ml-service:
+    build: ./services/ml-service
+    container_name: tech-stack-ml
+    ports:
+      - "5002:5002"
+    volumes:
+      - ./services/ml-service:/app
+      - ./data:/data
+    environment:
+      - DATA_PATH=/data/sample_projects.csv
+    networks:
+      - tech-stack-network
+    restart: unless-stopped
+
+  rl-service:
+    build: ./services/rl-service
+    container_name: tech-stack-rl
+    ports:
+      - "5003:5003"
+    volumes:
+      - ./services/rl-service:/app
+    networks:
+      - tech-stack-network
+    restart: unless-stopped
+
+  orchestrator:
+    build: ./services/orchestrator
+    container_name: tech-stack-orchestrator
+    ports:
+      - "5000:5000"
+    depends_on:
+      - prolog-service
+      - ml-service
+      - rl-service
+    networks:
+      - tech-stack-network
+    environment:
+      - PROLOG_SERVICE=http://prolog-service:5001
+      - ML_SERVICE=http://ml-service:5002
+      - RL_SERVICE=http://rl-service:5003
+    restart: unless-stopped
+
+networks:
+  tech-stack-network:
+    driver: bridge

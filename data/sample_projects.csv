@@ -1,0 +1,2001 @@
+project_type,team_size,budget,timeline,scalability_need,security_level,backend,frontend,database,deployment,testing
+microservices,7,medium,22,high,medium,Flask,Vue,PostgreSQL,Kubernetes,PyTest
+inventory_system,14,high,1,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+marketplace_app,3,high,3,low,low,Spring Boot,Angular,SQLite,Docker,JUnit
+machine_learning_api,1,high,1,high,medium,Flask,React,PostgreSQL,AWS,PyTest
+gaming_backend,9,high,10,medium,low,Node.js,Svelte,MongoDB,AWS,Jest
+realtime_app,7,low,5,high,low,Node.js,Svelte,MongoDB,Heroku,Jest
+education_portal,5,high,14,medium,medium,Spring Boot,React,MongoDB,Heroku,JUnit
+startup_mvp,13,medium,12,medium,high,Django,Angular,PostgreSQL,AWS,Jest
+education_portal,4,medium,22,high,high,Django,React,PostgreSQL,Kubernetes,PyTest
+task_manager,2,high,23,high,low,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+video_platform,18,medium,3,high,medium,Node.js,React,PostgreSQL,Kubernetes,Jest
+mobile_api,8,medium,10,high,low,Spring Boot,React,PostgreSQL,Heroku,JUnit
+startup_mvp,7,low,5,low,high,Flask,Svelte,PostgreSQL,Heroku,PyTest
+mobile_api,17,medium,4,low,medium,Node.js,Angular,MySQL,Kubernetes,Jest
+crm_system,9,high,1,low,high,Flask,Vue,PostgreSQL,Kubernetes,JUnit
+weather_api,15,low,15,high,low,FastAPI,React,PostgreSQL,Heroku,PyTest
+enterprise_app,18,high,6,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+startup_mvp,14,high,23,medium,low,FastAPI,Angular,MySQL,AWS,Selenium
+social_network,9,low,22,high,high,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+enterprise_app,13,low,3,high,low,Flask,Angular,PostgreSQL,Heroku,Jest
+booking_system,9,medium,3,medium,medium,Flask,React,MySQL,Kubernetes,PyTest
+blog_platform,16,low,10,low,low,FastAPI,React,SQLite,Heroku,JUnit
+notification_service,20,medium,10,medium,low,Node.js,Angular,Redis,AWS,Jest
+data_dashboard,19,low,8,high,medium,FastAPI,Angular,PostgreSQL,Heroku,Selenium
+analytics_tool,15,high,11,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Jest
+task_manager,9,low,24,high,low,Flask,Svelte,PostgreSQL,Heroku,Jest
+weather_api,8,low,17,high,high,Flask,None,PostgreSQL,Heroku,Jest
+analytics_tool,3,low,4,high,high,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+fintech_platform,15,high,6,high,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+enterprise_app,9,medium,22,medium,medium,Django,Vue,Redis,Kubernetes,Jest
+microservices,15,low,1,medium,low,FastAPI,React,SQLite,Heroku,Selenium
+social_network,9,medium,15,medium,low,FastAPI,Svelte,SQLite,Kubernetes,Selenium
+weather_api,17,medium,5,low,low,Spring Boot,React,MySQL,Kubernetes,JUnit
+crm_system,13,medium,8,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+ecommerce,14,low,21,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+content_management,4,high,19,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+iot_platform,17,high,18,low,medium,Flask,React,MySQL,Kubernetes,JUnit
+video_platform,16,low,16,low,high,Django,React,PostgreSQL,Heroku,Selenium
+web_app,14,medium,5,high,medium,Flask,Angular,PostgreSQL,Kubernetes,Jest
+microservices,10,high,5,medium,low,FastAPI,React,PostgreSQL,AWS,Jest
+weather_api,1,low,3,medium,medium,Flask,None,MySQL,Heroku,PyTest
+machine_learning_api,20,high,3,high,low,FastAPI,React,PostgreSQL,AWS,Jest
+fintech_platform,17,low,19,medium,medium,Flask,Angular,SQLite,Heroku,Selenium
+startup_mvp,3,medium,16,low,high,Flask,Svelte,PostgreSQL,Docker,Jest
+api_service,14,low,15,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+gaming_backend,4,low,18,high,high,Node.js,Vue,Redis,Heroku,Jest
+inventory_system,18,high,22,low,low,FastAPI,React,MySQL,Kubernetes,Jest
+microservices,7,low,21,high,low,Flask,Svelte,PostgreSQL,Heroku,JUnit
+web_app,9,medium,16,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+web_app,18,medium,9,low,medium,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+inventory_system,11,medium,19,low,high,Django,Angular,PostgreSQL,AWS,Jest
+realtime_app,18,medium,4,medium,medium,Node.js,React,Redis,AWS,Jest
+video_platform,8,medium,14,medium,low,Django,React,MongoDB,Kubernetes,Selenium
+inventory_system,19,medium,2,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+gaming_backend,10,medium,17,high,high,Node.js,Angular,Redis,Kubernetes,Jest
+crm_system,19,medium,19,medium,medium,Django,React,MongoDB,Kubernetes,Selenium
+video_platform,15,high,5,medium,low,Spring Boot,Angular,SQLite,Kubernetes,JUnit
+video_platform,17,low,20,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+ecommerce,17,low,3,low,medium,FastAPI,Angular,MySQL,Heroku,Selenium
+video_platform,9,low,15,medium,low,FastAPI,Svelte,MySQL,Heroku,Selenium
+notification_service,6,low,3,medium,low,Node.js,Svelte,MySQL,Heroku,Jest
+enterprise_app,20,low,5,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+web_app,14,high,7,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,7,high,13,medium,high,FastAPI,Angular,PostgreSQL,AWS,PyTest
+data_dashboard,1,medium,6,medium,low,Flask,React,Redis,Heroku,JUnit
+healthcare_app,8,high,14,medium,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+analytics_tool,14,high,5,medium,medium,Django,React,PostgreSQL,Kubernetes,Selenium
+gaming_backend,20,high,6,low,medium,Node.js,Angular,Redis,AWS,Jest
+web_app,7,medium,24,low,medium,Django,Vue,SQLite,Heroku,PyTest
+content_management,20,low,14,high,low,FastAPI,Angular,PostgreSQL,Heroku,Jest
+crm_system,20,medium,19,low,low,Django,React,PostgreSQL,Kubernetes,Selenium
+enterprise_app,18,medium,12,medium,low,Django,Angular,MongoDB,AWS,JUnit
+mobile_api,15,medium,13,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,7,low,13,medium,medium,FastAPI,None,MySQL,Heroku,JUnit
+task_manager,4,low,23,high,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+healthcare_app,1,low,18,low,low,Flask,Svelte,SQLite,Heroku,Selenium
+task_manager,10,high,10,medium,high,Flask,React,PostgreSQL,AWS,PyTest
+chat_application,7,medium,7,low,medium,Node.js,React,Redis,AWS,Jest
+startup_mvp,18,medium,6,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+web_app,15,low,9,low,high,Django,Angular,PostgreSQL,Heroku,Jest
+healthcare_app,18,high,24,medium,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+inventory_system,20,low,19,medium,medium,Flask,React,MySQL,Heroku,Selenium
+weather_api,9,high,8,medium,medium,Node.js,React,MySQL,AWS,Jest
+microservices,5,medium,3,high,medium,FastAPI,React,PostgreSQL,AWS,Jest
+inventory_system,14,medium,18,high,medium,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+realtime_app,1,medium,5,high,high,Node.js,React,Redis,AWS,Jest
+web_app,10,high,1,high,high,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+startup_mvp,13,medium,23,low,low,Django,Angular,Redis,Kubernetes,JUnit
+startup_mvp,8,medium,20,low,medium,Flask,React,PostgreSQL,Heroku,JUnit
+healthcare_app,20,low,9,medium,medium,Flask,React,SQLite,Heroku,Selenium
+streaming_service,20,medium,5,low,low,Node.js,React,MongoDB,AWS,Jest
+streaming_service,1,medium,19,high,low,Node.js,Angular,Redis,Docker,Jest
+healthcare_app,16,medium,5,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+healthcare_app,4,high,23,medium,low,Django,Svelte,MongoDB,Docker,Selenium
+video_platform,16,medium,6,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+machine_learning_api,18,high,16,medium,low,Flask,React,Redis,Kubernetes,Selenium
+data_dashboard,18,low,22,medium,low,FastAPI,Angular,SQLite,Heroku,PyTest
+mobile_api,7,low,18,high,medium,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+weather_api,8,low,12,low,high,FastAPI,None,PostgreSQL,Heroku,PyTest
+video_platform,1,medium,22,medium,medium,Django,Angular,MySQL,Kubernetes,Selenium
+streaming_service,17,high,19,high,high,Django,React,Redis,AWS,JUnit
+data_dashboard,9,high,14,low,low,Django,Svelte,MongoDB,Kubernetes,Selenium
+web_app,4,high,20,high,medium,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+marketplace_app,20,high,23,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+data_dashboard,1,medium,20,low,medium,Node.js,React,SQLite,Docker,Jest
+gaming_backend,16,high,21,low,low,Node.js,Angular,MongoDB,AWS,Jest
+video_platform,18,medium,12,low,low,Django,Angular,Redis,Kubernetes,Selenium
+startup_mvp,1,low,6,high,medium,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+booking_system,6,low,20,low,low,FastAPI,Svelte,SQLite,Heroku,JUnit
+ecommerce,6,low,6,medium,medium,Flask,Vue,MySQL,Heroku,Selenium
+api_service,2,high,23,medium,high,FastAPI,None,PostgreSQL,AWS,Jest
+booking_system,6,low,8,high,high,Flask,Vue,PostgreSQL,Heroku,Jest
+social_network,7,low,18,low,low,Flask,Svelte,SQLite,Heroku,Selenium
+enterprise_app,7,high,3,high,high,Django,Vue,PostgreSQL,AWS,Selenium
+streaming_service,16,high,7,medium,medium,Node.js,React,MongoDB,AWS,Jest
+iot_platform,3,high,21,medium,low,FastAPI,Angular,MySQL,Docker,PyTest
+healthcare_app,11,high,6,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+ecommerce,10,low,12,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+web_app,11,high,13,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+analytics_tool,12,medium,8,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+ecommerce,3,high,14,low,medium,FastAPI,Svelte,PostgreSQL,AWS,Selenium
+data_dashboard,20,high,22,high,low,Django,React,PostgreSQL,AWS,PyTest
+gaming_backend,17,medium,1,high,medium,Node.js,Angular,MongoDB,AWS,Jest
+weather_api,20,high,15,high,medium,FastAPI,None,PostgreSQL,AWS,JUnit
+notification_service,3,medium,5,medium,low,Node.js,Vue,MySQL,AWS,Jest
+chat_application,4,high,1,medium,low,Node.js,Vue,MongoDB,Docker,Jest
+chat_application,16,medium,8,high,medium,Node.js,Angular,Redis,Kubernetes,Jest
+data_dashboard,13,low,4,high,medium,Flask,Angular,PostgreSQL,Heroku,PyTest
+task_manager,18,high,5,medium,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+ecommerce,16,high,16,low,low,Flask,React,Redis,AWS,Selenium
+data_dashboard,15,high,18,low,low,Flask,React,MySQL,Kubernetes,PyTest
+blog_platform,13,high,10,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+blog_platform,15,medium,20,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,2,high,12,medium,medium,Spring Boot,Vue,Redis,Heroku,JUnit
+weather_api,19,low,24,low,medium,Flask,None,MySQL,Heroku,Jest
+content_management,15,high,21,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+ecommerce,20,low,24,medium,medium,FastAPI,React,SQLite,Heroku,Selenium
+blog_platform,2,medium,12,high,medium,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+notification_service,2,high,9,medium,high,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+machine_learning_api,11,medium,12,high,high,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+ecommerce,8,medium,2,high,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+social_network,15,high,1,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+data_dashboard,17,low,9,low,medium,FastAPI,React,MySQL,Heroku,Selenium
+enterprise_app,2,low,1,medium,medium,Flask,Vue,SQLite,Heroku,Jest
+healthcare_app,1,high,9,high,low,FastAPI,Vue,PostgreSQL,Kubernetes,Selenium
+social_network,15,low,14,high,medium,Flask,React,PostgreSQL,Heroku,Selenium
+task_manager,10,medium,4,high,medium,FastAPI,Svelte,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,19,medium,12,low,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+web_app,16,medium,16,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+social_network,19,medium,2,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,3,high,7,high,high,Flask,None,PostgreSQL,Kubernetes,JUnit
+enterprise_app,3,low,4,medium,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+inventory_system,17,high,9,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+task_manager,16,high,15,low,medium,Flask,Angular,SQLite,AWS,JUnit
+api_service,20,medium,10,high,medium,Flask,React,PostgreSQL,Kubernetes,JUnit
+gaming_backend,11,high,6,medium,medium,Node.js,React,Redis,Kubernetes,Jest
+social_network,20,low,11,high,low,Flask,React,PostgreSQL,Heroku,Selenium
+chat_application,1,low,24,high,medium,Node.js,Vue,MongoDB,Heroku,Jest
+web_app,5,high,3,high,low,Django,Svelte,PostgreSQL,Kubernetes,Jest
+marketplace_app,20,high,5,medium,medium,Flask,React,MySQL,Kubernetes,Selenium
+chat_application,19,medium,8,high,medium,Node.js,Angular,MongoDB,AWS,Jest
+microservices,8,low,12,high,medium,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+enterprise_app,17,low,23,low,low,Flask,React,MySQL,Heroku,PyTest
+microservices,16,low,4,high,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+social_network,7,low,17,high,low,Flask,Vue,PostgreSQL,Heroku,Selenium
+machine_learning_api,10,low,4,high,low,FastAPI,React,PostgreSQL,Heroku,PyTest
+machine_learning_api,9,medium,20,low,low,FastAPI,None,MongoDB,Kubernetes,Jest
+realtime_app,6,high,24,low,high,Node.js,Angular,MongoDB,Heroku,Jest
+education_portal,18,medium,5,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+education_portal,1,medium,17,low,low,Spring Boot,Angular,Redis,AWS,JUnit
+machine_learning_api,4,high,14,low,medium,FastAPI,None,PostgreSQL,Heroku,PyTest
+streaming_service,16,medium,8,low,medium,Node.js,React,Redis,AWS,Jest
+streaming_service,7,high,6,medium,high,Node.js,Angular,Redis,AWS,Jest
+social_network,20,low,11,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+booking_system,3,low,13,low,high,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+ecommerce,5,high,6,high,low,Django,Svelte,PostgreSQL,Kubernetes,Selenium
+notification_service,12,high,13,low,low,Node.js,Angular,PostgreSQL,AWS,Jest
+startup_mvp,9,medium,14,high,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+enterprise_app,16,low,20,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+iot_platform,4,medium,13,high,low,Flask,React,PostgreSQL,Heroku,Selenium
+iot_platform,11,low,4,high,high,Django,Angular,PostgreSQL,Heroku,Selenium
+chat_application,18,high,10,medium,high,Django,React,MongoDB,AWS,Jest
+realtime_app,1,medium,10,high,medium,Node.js,Svelte,MongoDB,AWS,Jest
+notification_service,4,low,20,low,medium,Node.js,Svelte,SQLite,Heroku,Jest
+realtime_app,20,medium,1,medium,high,Spring Boot,Angular,MongoDB,AWS,JUnit
+web_app,5,high,9,high,medium,Django,Svelte,PostgreSQL,Kubernetes,Jest
+chat_application,7,high,7,medium,low,Node.js,Vue,Redis,Heroku,Jest
+analytics_tool,15,medium,16,high,high,Django,Angular,PostgreSQL,AWS,Jest
+recommendation_engine,15,medium,14,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+streaming_service,7,medium,19,high,low,Node.js,React,MongoDB,Kubernetes,Jest
+recommendation_engine,18,medium,2,medium,medium,Flask,React,MongoDB,Kubernetes,PyTest
+ecommerce,4,high,7,high,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+crm_system,13,medium,23,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+analytics_tool,13,medium,22,low,low,Flask,React,MySQL,AWS,PyTest
+iot_platform,8,medium,17,low,low,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+api_service,9,high,19,low,high,Flask,React,PostgreSQL,Kubernetes,PyTest
+chat_application,3,high,18,low,medium,Node.js,Angular,MongoDB,Docker,Jest
+notification_service,19,low,22,high,low,Node.js,Angular,PostgreSQL,Heroku,Jest
+enterprise_app,20,medium,17,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+gaming_backend,16,high,4,medium,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+task_manager,10,medium,14,high,high,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+fintech_platform,6,low,18,medium,high,Flask,Vue,PostgreSQL,Heroku,PyTest
+inventory_system,16,medium,16,medium,medium,Django,React,SQLite,Kubernetes,JUnit
+booking_system,4,low,14,medium,low,FastAPI,Vue,SQLite,Heroku,PyTest
+ecommerce,6,low,4,low,low,Flask,Svelte,MySQL,Heroku,Selenium
+enterprise_app,18,medium,13,medium,medium,Flask,React,PostgreSQL,Kubernetes,Selenium
+healthcare_app,8,medium,21,low,high,Node.js,React,PostgreSQL,Kubernetes,Jest
+api_service,15,high,15,low,high,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+startup_mvp,20,medium,5,medium,low,Spring Boot,React,MongoDB,AWS,JUnit
+notification_service,19,high,16,low,low,Node.js,React,MySQL,AWS,Jest
+analytics_tool,7,low,1,low,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+video_platform,3,low,13,low,low,Flask,Vue,SQLite,Heroku,Selenium
+chat_application,6,medium,21,medium,medium,Node.js,Svelte,Redis,AWS,Jest
+microservices,10,medium,11,high,low,FastAPI,React,PostgreSQL,AWS,Selenium
+task_manager,4,medium,13,low,high,FastAPI,Angular,PostgreSQL,Docker,Jest
+iot_platform,7,medium,8,low,low,Flask,Angular,PostgreSQL,Kubernetes,Selenium
+crm_system,5,low,12,low,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+enterprise_app,7,low,1,high,medium,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+chat_application,14,medium,3,high,low,Node.js,React,Redis,AWS,Jest
+video_platform,3,medium,5,high,high,Node.js,React,PostgreSQL,AWS,Jest
+crm_system,20,medium,17,high,medium,FastAPI,Angular,PostgreSQL,AWS,Selenium
+fintech_platform,2,medium,15,low,low,Spring Boot,Vue,SQLite,Kubernetes,JUnit
+realtime_app,9,high,18,low,medium,Node.js,Vue,Redis,Kubernetes,Jest
+enterprise_app,2,medium,7,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+enterprise_app,9,medium,16,low,low,FastAPI,Vue,PostgreSQL,AWS,Jest
+realtime_app,3,low,3,medium,medium,Node.js,Vue,Redis,Heroku,Jest
+mobile_api,15,medium,8,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+iot_platform,14,medium,21,low,medium,Django,React,PostgreSQL,Kubernetes,Selenium
+machine_learning_api,12,high,8,high,low,FastAPI,React,PostgreSQL,AWS,PyTest
+ecommerce,13,low,23,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+enterprise_app,13,medium,17,medium,low,Node.js,React,MySQL,AWS,Jest
+machine_learning_api,5,medium,7,low,low,Flask,React,PostgreSQL,Kubernetes,Jest
+booking_system,10,high,20,low,low,Django,Angular,MySQL,AWS,Jest
+streaming_service,12,high,19,medium,low,Node.js,React,Redis,Kubernetes,Jest
+content_management,20,medium,12,medium,high,Django,React,PostgreSQL,Kubernetes,Jest
+video_platform,20,high,21,low,low,Django,React,MySQL,Kubernetes,Selenium
+content_management,15,high,4,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+gaming_backend,2,medium,12,medium,low,Node.js,Svelte,Redis,Docker,Jest
+content_management,10,low,6,low,medium,Flask,Svelte,MySQL,Heroku,Jest
+booking_system,13,high,19,medium,low,Django,React,MySQL,AWS,JUnit
+web_app,13,medium,10,high,medium,Django,React,PostgreSQL,Kubernetes,Jest
+weather_api,18,medium,1,medium,medium,Django,None,PostgreSQL,Kubernetes,JUnit
+marketplace_app,12,medium,12,medium,high,Django,React,PostgreSQL,AWS,Selenium
+inventory_system,1,high,24,medium,high,Spring Boot,Svelte,PostgreSQL,Heroku,JUnit
+api_service,19,low,13,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+booking_system,5,high,24,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+video_platform,15,high,13,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+video_platform,10,low,6,high,medium,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+task_manager,8,high,6,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,JUnit
+startup_mvp,6,low,15,high,low,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+marketplace_app,20,high,10,low,high,Django,React,PostgreSQL,Kubernetes,Selenium
+microservices,3,high,11,low,low,Flask,Vue,Redis,Docker,Selenium
+streaming_service,1,high,12,medium,high,Node.js,Vue,MongoDB,Docker,Jest
+content_management,10,medium,17,medium,medium,Spring Boot,Vue,MongoDB,Kubernetes,JUnit
+startup_mvp,17,medium,18,low,low,Flask,React,SQLite,AWS,Jest
+data_dashboard,7,medium,9,medium,low,Django,Angular,MySQL,Docker,JUnit
+streaming_service,4,medium,5,high,low,Node.js,React,Redis,Heroku,Jest
+blog_platform,14,medium,18,medium,low,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+microservices,5,high,20,medium,high,Flask,Vue,PostgreSQL,AWS,Jest
+blog_platform,9,low,14,high,high,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+recommendation_engine,8,medium,6,medium,high,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+ecommerce,15,medium,15,medium,low,Spring Boot,React,MongoDB,Kubernetes,JUnit
+video_platform,8,medium,15,low,medium,Spring Boot,Angular,SQLite,AWS,JUnit
+inventory_system,1,high,15,low,high,Django,Vue,PostgreSQL,AWS,Selenium
+startup_mvp,16,medium,15,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+microservices,11,low,20,high,high,Django,React,PostgreSQL,Heroku,Jest
+education_portal,13,low,13,low,low,FastAPI,Angular,MySQL,Heroku,Selenium
+video_platform,16,high,13,high,low,Django,React,PostgreSQL,Kubernetes,Selenium
+healthcare_app,18,medium,10,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+startup_mvp,3,low,18,low,high,FastAPI,Vue,PostgreSQL,Heroku,Jest
+education_portal,11,low,3,low,low,FastAPI,Angular,SQLite,Heroku,JUnit
+machine_learning_api,10,medium,21,medium,medium,Flask,None,SQLite,Kubernetes,Selenium
+crm_system,10,high,5,medium,low,Node.js,Svelte,PostgreSQL,AWS,Jest
+machine_learning_api,15,low,9,medium,low,Flask,React,SQLite,Heroku,PyTest
+data_dashboard,11,medium,20,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+api_service,17,high,7,low,medium,FastAPI,React,MongoDB,AWS,PyTest
+iot_platform,12,high,4,medium,low,FastAPI,Angular,SQLite,Kubernetes,Selenium
+ecommerce,14,high,24,low,low,FastAPI,React,MongoDB,AWS,Selenium
+task_manager,11,high,16,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+crm_system,3,medium,9,low,medium,Django,React,SQLite,AWS,Jest
+streaming_service,14,low,13,high,medium,Node.js,Angular,MongoDB,Heroku,Jest
+video_platform,1,low,6,high,low,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+mobile_api,13,high,21,medium,medium,FastAPI,Angular,MongoDB,AWS,PyTest
+video_platform,7,high,22,low,medium,FastAPI,Svelte,SQLite,Docker,Selenium
+microservices,17,medium,13,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+ecommerce,12,medium,10,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+recommendation_engine,17,high,4,medium,low,FastAPI,Angular,PostgreSQL,Kubernetes,Selenium
+data_dashboard,4,low,13,low,low,FastAPI,Svelte,SQLite,Heroku,PyTest
+marketplace_app,3,medium,10,medium,low,Django,React,MySQL,AWS,Selenium
+task_manager,15,medium,2,low,low,Node.js,Angular,MySQL,AWS,Jest
+social_network,17,medium,21,high,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+fintech_platform,10,high,14,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+social_network,8,medium,24,low,medium,Django,Vue,SQLite,AWS,Selenium
+api_service,6,low,3,low,low,FastAPI,React,MySQL,Heroku,PyTest
+machine_learning_api,3,high,19,high,high,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+social_network,14,medium,15,medium,low,Django,React,PostgreSQL,Kubernetes,Selenium
+social_network,15,low,15,high,medium,Flask,Angular,PostgreSQL,Heroku,Selenium
+booking_system,10,medium,4,high,high,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+microservices,20,medium,14,low,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+streaming_service,1,low,11,medium,low,Node.js,Vue,MongoDB,Heroku,Jest
+crm_system,7,medium,3,high,low,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+machine_learning_api,17,medium,23,medium,medium,Flask,None,MySQL,AWS,PyTest
+video_platform,17,medium,11,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+inventory_system,16,low,2,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+api_service,15,low,20,medium,medium,Flask,React,MySQL,Heroku,Selenium
+fintech_platform,11,high,14,medium,high,Django,React,PostgreSQL,Kubernetes,JUnit
+gaming_backend,6,medium,16,high,high,Node.js,Svelte,MongoDB,Kubernetes,Jest
+social_network,8,high,23,medium,high,Django,React,PostgreSQL,AWS,Selenium
+notification_service,4,high,23,medium,medium,Node.js,React,SQLite,Heroku,Jest
+weather_api,3,high,5,low,medium,Django,None,PostgreSQL,Heroku,JUnit
+iot_platform,17,high,22,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+education_portal,14,medium,7,high,medium,Flask,Angular,PostgreSQL,AWS,JUnit
+machine_learning_api,13,high,12,medium,high,Django,None,PostgreSQL,AWS,JUnit
+recommendation_engine,17,medium,8,medium,low,Django,React,PostgreSQL,AWS,Selenium
+enterprise_app,17,medium,19,low,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+inventory_system,14,high,3,low,medium,Spring Boot,React,SQLite,Kubernetes,JUnit
+inventory_system,3,medium,20,high,high,Node.js,Vue,PostgreSQL,Kubernetes,Jest
+startup_mvp,12,low,12,medium,medium,FastAPI,Angular,SQLite,Heroku,PyTest
+marketplace_app,20,high,13,low,medium,Node.js,Angular,Redis,Kubernetes,Jest
+ecommerce,15,medium,24,medium,low,Spring Boot,Angular,MySQL,AWS,JUnit
+inventory_system,11,low,2,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+realtime_app,20,high,17,high,low,Node.js,Angular,Redis,Kubernetes,Jest
+crm_system,1,high,9,low,high,Django,Angular,PostgreSQL,AWS,JUnit
+content_management,18,medium,16,high,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+task_manager,3,medium,8,low,low,Spring Boot,Angular,MongoDB,Heroku,JUnit
+web_app,2,medium,23,low,medium,Django,React,MySQL,Heroku,PyTest
+analytics_tool,3,high,19,high,high,Django,Vue,PostgreSQL,Kubernetes,JUnit
+enterprise_app,16,medium,7,high,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+web_app,9,high,2,high,low,Django,React,PostgreSQL,Kubernetes,Jest
+healthcare_app,3,medium,11,high,low,Spring Boot,Svelte,PostgreSQL,Docker,JUnit
+iot_platform,13,medium,14,low,medium,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+fintech_platform,11,high,20,high,medium,FastAPI,React,PostgreSQL,AWS,Selenium
+notification_service,7,low,7,low,high,Node.js,Vue,PostgreSQL,Heroku,Jest
+iot_platform,14,medium,18,medium,low,FastAPI,React,MySQL,Kubernetes,JUnit
+data_dashboard,20,high,12,medium,low,FastAPI,Angular,PostgreSQL,Kubernetes,JUnit
+booking_system,12,high,12,medium,low,Flask,Angular,PostgreSQL,Kubernetes,PyTest
+task_manager,9,low,23,medium,medium,FastAPI,Svelte,SQLite,Heroku,Jest
+weather_api,7,high,17,high,low,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+iot_platform,13,medium,8,low,low,Django,Angular,Redis,Kubernetes,PyTest
+iot_platform,2,low,18,high,low,Flask,Svelte,PostgreSQL,Heroku,Selenium
+web_app,15,low,17,high,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+crm_system,11,low,14,high,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+gaming_backend,8,high,14,low,low,Node.js,Vue,Redis,Heroku,Jest
+analytics_tool,6,low,2,low,high,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+ecommerce,12,low,17,high,medium,Flask,React,PostgreSQL,Heroku,Selenium
+marketplace_app,17,high,6,medium,medium,Spring Boot,React,MySQL,Kubernetes,JUnit
+streaming_service,6,low,6,high,high,Node.js,Vue,Redis,Heroku,Jest
+machine_learning_api,14,low,3,medium,low,Flask,None,MySQL,Heroku,PyTest
+analytics_tool,9,low,21,low,high,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+booking_system,19,high,9,low,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+healthcare_app,16,medium,23,low,low,Django,Angular,MySQL,AWS,Selenium
+realtime_app,11,medium,23,medium,high,Django,Angular,Redis,AWS,Jest
+enterprise_app,15,medium,24,medium,high,Django,Angular,PostgreSQL,AWS,Jest
+fintech_platform,5,high,21,high,high,FastAPI,Vue,PostgreSQL,AWS,JUnit
+notification_service,11,high,22,medium,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+realtime_app,12,high,6,high,high,Spring Boot,Angular,Redis,Kubernetes,JUnit
+recommendation_engine,7,high,17,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+fintech_platform,1,low,2,low,medium,FastAPI,Vue,SQLite,Heroku,Jest
+video_platform,6,medium,20,medium,high,Spring Boot,Svelte,PostgreSQL,Docker,JUnit
+chat_application,19,high,13,high,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+weather_api,20,low,23,medium,medium,Flask,React,SQLite,Heroku,Jest
+realtime_app,1,medium,18,medium,low,Node.js,Angular,Redis,Kubernetes,Jest
+task_manager,13,high,8,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+inventory_system,16,medium,7,high,low,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+mobile_api,11,low,5,medium,high,Django,React,PostgreSQL,Heroku,Jest
+recommendation_engine,11,medium,12,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+analytics_tool,11,high,5,medium,high,Django,React,PostgreSQL,AWS,Jest
+ecommerce,14,high,17,medium,medium,Django,React,Redis,AWS,Selenium
+social_network,10,low,20,medium,low,FastAPI,Vue,MySQL,Heroku,Selenium
+startup_mvp,12,medium,12,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+iot_platform,5,high,13,low,low,FastAPI,Vue,SQLite,Docker,PyTest
+video_platform,11,low,2,low,high,Django,Angular,PostgreSQL,Heroku,Selenium
+weather_api,4,medium,21,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+machine_learning_api,12,high,9,high,low,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+content_management,1,medium,11,low,medium,Spring Boot,Svelte,MySQL,AWS,JUnit
+content_management,3,high,5,medium,medium,FastAPI,Svelte,PostgreSQL,Docker,Jest
+booking_system,19,high,14,medium,low,Node.js,React,PostgreSQL,Kubernetes,Jest
+task_manager,8,low,21,high,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+realtime_app,7,medium,9,low,high,Node.js,Angular,Redis,Kubernetes,Jest
+data_dashboard,10,medium,3,medium,low,FastAPI,Svelte,MySQL,AWS,Jest
+social_network,18,high,6,high,low,Django,React,PostgreSQL,AWS,Selenium
+ecommerce,9,medium,11,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+chat_application,16,medium,8,medium,low,Node.js,React,MongoDB,AWS,Jest
+microservices,10,high,23,medium,medium,Flask,Vue,MySQL,Kubernetes,Selenium
+content_management,20,low,5,high,high,Django,Angular,PostgreSQL,Heroku,Selenium
+recommendation_engine,4,medium,1,high,low,Node.js,React,PostgreSQL,Kubernetes,Jest
+api_service,5,low,3,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+analytics_tool,17,low,18,high,medium,Flask,Angular,PostgreSQL,Heroku,Selenium
+content_management,20,low,24,high,medium,Flask,Angular,PostgreSQL,Heroku,JUnit
+crm_system,5,medium,15,medium,medium,Django,Svelte,SQLite,AWS,Jest
+video_platform,8,high,20,low,medium,FastAPI,Vue,MongoDB,Kubernetes,Selenium
+notification_service,1,low,4,medium,medium,Node.js,Svelte,SQLite,Heroku,Jest
+task_manager,11,high,9,high,medium,Django,Angular,PostgreSQL,Kubernetes,JUnit
+ecommerce,14,medium,5,low,high,Django,Angular,PostgreSQL,AWS,Selenium
+microservices,5,high,5,high,high,Flask,Svelte,PostgreSQL,AWS,PyTest
+blog_platform,13,medium,23,medium,medium,Spring Boot,React,Redis,Kubernetes,JUnit
+recommendation_engine,1,low,5,low,low,Flask,Svelte,MySQL,Heroku,JUnit
+api_service,11,medium,1,high,medium,Flask,React,PostgreSQL,Kubernetes,Jest
+inventory_system,13,low,16,high,high,Django,Angular,PostgreSQL,Heroku,Selenium
+ecommerce,17,high,7,high,medium,Django,Angular,PostgreSQL,Kubernetes,Selenium
+enterprise_app,9,high,13,high,high,Django,Vue,PostgreSQL,AWS,PyTest
+fintech_platform,20,medium,16,medium,low,FastAPI,Angular,MongoDB,Kubernetes,JUnit
+analytics_tool,9,high,24,low,high,FastAPI,React,PostgreSQL,Kubernetes,PyTest
+iot_platform,1,low,19,high,high,FastAPI,Svelte,PostgreSQL,Heroku,JUnit
+crm_system,2,low,21,medium,medium,Flask,Vue,SQLite,Heroku,Selenium
+crm_system,14,medium,16,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+marketplace_app,11,low,15,high,high,Django,React,PostgreSQL,Heroku,Selenium
+notification_service,9,medium,14,low,low,Node.js,Vue,SQLite,AWS,Jest
+crm_system,11,low,15,medium,medium,FastAPI,Angular,SQLite,Heroku,Selenium
+fintech_platform,6,medium,22,medium,medium,FastAPI,React,MongoDB,Heroku,PyTest
+ecommerce,18,low,3,low,high,Django,Angular,PostgreSQL,Heroku,Selenium
+analytics_tool,2,low,13,medium,medium,FastAPI,Vue,MySQL,Heroku,Jest
+weather_api,9,low,21,medium,medium,Flask,React,SQLite,Heroku,JUnit
+analytics_tool,14,low,12,medium,low,FastAPI,Angular,SQLite,Heroku,PyTest
+notification_service,9,low,6,medium,low,Node.js,Svelte,SQLite,Heroku,Jest
+startup_mvp,6,medium,5,high,medium,FastAPI,React,PostgreSQL,Docker,Jest
+streaming_service,15,low,7,high,low,Node.js,React,Redis,Heroku,Jest
+startup_mvp,16,low,24,medium,medium,Flask,React,MySQL,Heroku,Jest
+video_platform,6,medium,15,high,medium,Django,Svelte,PostgreSQL,Kubernetes,Selenium
+content_management,16,medium,22,high,low,Django,React,PostgreSQL,Kubernetes,Jest
+iot_platform,4,low,22,high,high,FastAPI,Svelte,PostgreSQL,Heroku,JUnit
+api_service,3,high,22,medium,high,FastAPI,React,PostgreSQL,Heroku,PyTest
+inventory_system,20,high,10,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+api_service,11,low,6,medium,low,Flask,React,MySQL,Heroku,Selenium
+content_management,15,medium,13,high,medium,Node.js,React,PostgreSQL,AWS,Jest
+weather_api,1,low,13,high,high,Flask,None,PostgreSQL,Heroku,Jest
+data_dashboard,9,low,9,high,medium,Flask,Vue,PostgreSQL,Heroku,JUnit
+streaming_service,3,low,6,medium,low,Node.js,Vue,MongoDB,Heroku,Jest
+machine_learning_api,7,low,20,high,high,Flask,None,PostgreSQL,Heroku,JUnit
+enterprise_app,14,high,24,high,low,Django,Angular,PostgreSQL,AWS,PyTest
+social_network,13,low,20,high,medium,FastAPI,Angular,PostgreSQL,Heroku,Selenium
+healthcare_app,19,medium,22,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+enterprise_app,3,high,18,low,low,Spring Boot,React,Redis,AWS,JUnit
+education_portal,1,high,2,medium,low,Node.js,Angular,MongoDB,Docker,Jest
+enterprise_app,20,low,7,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+education_portal,9,medium,6,medium,medium,Flask,Vue,Redis,Kubernetes,JUnit
+notification_service,10,low,11,high,low,Node.js,Vue,PostgreSQL,Heroku,Jest
+api_service,9,high,19,low,low,FastAPI,None,MySQL,AWS,JUnit
+recommendation_engine,4,high,8,high,high,FastAPI,Vue,PostgreSQL,Kubernetes,JUnit
+chat_application,13,high,13,high,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+microservices,11,low,12,medium,medium,Flask,React,SQLite,Heroku,Jest
+data_dashboard,7,high,3,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+notification_service,12,low,1,medium,high,Django,React,PostgreSQL,Heroku,JUnit
+recommendation_engine,7,low,12,medium,medium,Flask,Svelte,MySQL,Heroku,Selenium
+recommendation_engine,3,low,3,low,low,Flask,Vue,MySQL,Heroku,PyTest
+ecommerce,4,medium,8,low,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+notification_service,3,high,24,medium,high,Node.js,Vue,PostgreSQL,AWS,Jest
+api_service,6,low,21,low,high,FastAPI,None,PostgreSQL,Heroku,JUnit
+data_dashboard,5,medium,19,medium,high,Django,Angular,PostgreSQL,Heroku,PyTest
+weather_api,10,low,19,medium,high,FastAPI,None,PostgreSQL,Heroku,Selenium
+social_network,15,medium,7,medium,low,Flask,Angular,MySQL,AWS,Selenium
+inventory_system,17,low,9,medium,high,Django,Angular,PostgreSQL,Heroku,PyTest
+video_platform,18,low,22,low,medium,Flask,React,SQLite,Heroku,Selenium
+blog_platform,1,medium,22,medium,low,Node.js,React,Redis,Heroku,Jest
+notification_service,2,high,21,low,high,Node.js,Vue,PostgreSQL,Kubernetes,Jest
+weather_api,13,high,6,low,medium,Django,React,MongoDB,Kubernetes,Selenium
+video_platform,11,low,1,low,low,Flask,Angular,MySQL,Heroku,Selenium
+booking_system,20,low,23,high,low,FastAPI,Angular,PostgreSQL,Heroku,PyTest
+iot_platform,13,low,8,low,medium,Flask,React,MySQL,Heroku,Jest
+startup_mvp,5,high,9,low,medium,Django,Vue,SQLite,Docker,JUnit
+marketplace_app,13,medium,9,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+enterprise_app,6,medium,13,low,medium,Django,Svelte,MongoDB,Heroku,JUnit
+content_management,20,high,12,low,medium,Spring Boot,React,SQLite,AWS,JUnit
+inventory_system,18,high,12,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+inventory_system,14,high,10,medium,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+video_platform,11,medium,10,medium,medium,FastAPI,Angular,SQLite,AWS,Selenium
+web_app,9,high,2,low,medium,Node.js,React,PostgreSQL,Kubernetes,Jest
+web_app,8,low,13,low,medium,FastAPI,Svelte,MySQL,Heroku,JUnit
+machine_learning_api,3,high,14,high,low,Flask,React,PostgreSQL,AWS,PyTest
+microservices,8,high,1,medium,medium,FastAPI,Angular,MongoDB,AWS,Selenium
+content_management,18,high,17,medium,medium,Django,Angular,Redis,AWS,Jest
+marketplace_app,17,high,13,medium,low,FastAPI,React,MySQL,AWS,Selenium
+marketplace_app,3,high,8,high,high,FastAPI,Svelte,PostgreSQL,AWS,Selenium
+data_dashboard,20,medium,17,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+streaming_service,10,low,18,high,medium,Node.js,Vue,Redis,Heroku,Jest
+realtime_app,1,high,8,medium,medium,Node.js,Angular,MongoDB,AWS,Jest
+social_network,16,high,11,low,medium,Spring Boot,React,MongoDB,AWS,JUnit
+web_app,12,high,22,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+iot_platform,12,low,21,medium,low,Flask,Angular,SQLite,Heroku,Jest
+startup_mvp,3,low,23,medium,medium,Flask,Vue,SQLite,Heroku,Selenium
+task_manager,8,medium,13,medium,high,Node.js,React,PostgreSQL,Heroku,Jest
+realtime_app,11,low,11,high,medium,Node.js,Angular,MongoDB,Heroku,Jest
+ecommerce,9,low,17,low,medium,FastAPI,Vue,SQLite,Heroku,Selenium
+mobile_api,1,high,22,low,high,FastAPI,Svelte,PostgreSQL,AWS,PyTest
+task_manager,9,low,16,low,medium,Flask,Svelte,SQLite,Heroku,Jest
+gaming_backend,9,low,4,medium,low,Node.js,Vue,MongoDB,Heroku,Jest
+blog_platform,2,low,21,high,low,Flask,Vue,PostgreSQL,Heroku,PyTest
+web_app,11,low,24,medium,medium,Flask,Angular,SQLite,Heroku,PyTest
+fintech_platform,18,medium,7,low,medium,Node.js,React,PostgreSQL,Kubernetes,Jest
+weather_api,11,medium,14,medium,high,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+gaming_backend,20,low,13,low,low,Node.js,React,MongoDB,Heroku,Jest
+microservices,1,medium,9,high,high,FastAPI,Svelte,PostgreSQL,AWS,JUnit
+microservices,13,high,8,medium,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+healthcare_app,1,low,23,medium,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+microservices,5,medium,14,medium,medium,Flask,Svelte,PostgreSQL,Heroku,Selenium
+booking_system,14,low,2,medium,medium,Flask,Angular,MySQL,Heroku,Jest
+gaming_backend,10,high,20,low,medium,Node.js,Svelte,Redis,Kubernetes,Jest
+weather_api,14,low,22,medium,medium,Flask,React,MySQL,Heroku,Selenium
+ecommerce,18,low,22,high,medium,FastAPI,Angular,PostgreSQL,Heroku,Selenium
+video_platform,18,medium,12,high,low,Flask,React,PostgreSQL,AWS,Selenium
+booking_system,15,low,22,medium,high,Django,React,PostgreSQL,Heroku,JUnit
+weather_api,18,high,22,low,low,Spring Boot,None,SQLite,Kubernetes,JUnit
+video_platform,9,medium,20,low,medium,Node.js,React,SQLite,Kubernetes,Jest
+chat_application,13,high,9,low,high,Django,Angular,MongoDB,Kubernetes,Jest
+video_platform,18,low,18,medium,medium,Flask,Angular,SQLite,Heroku,Selenium
+startup_mvp,20,low,18,high,low,FastAPI,React,PostgreSQL,Heroku,JUnit
+crm_system,6,high,4,low,medium,Node.js,Angular,MySQL,AWS,Jest
+weather_api,16,low,12,low,medium,Flask,None,SQLite,Heroku,Selenium
+marketplace_app,4,medium,14,low,high,Flask,Angular,PostgreSQL,AWS,Selenium
+crm_system,5,low,15,medium,low,FastAPI,Vue,MySQL,Heroku,Selenium
+data_dashboard,19,medium,13,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+iot_platform,6,medium,12,high,medium,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+video_platform,17,low,20,high,medium,Flask,Angular,PostgreSQL,Heroku,Selenium
+enterprise_app,10,medium,14,medium,high,Flask,Vue,PostgreSQL,Kubernetes,JUnit
+chat_application,15,high,18,medium,medium,Node.js,React,Redis,Kubernetes,Jest
+ecommerce,11,high,19,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+task_manager,13,high,4,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+healthcare_app,8,low,24,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+gaming_backend,13,high,21,medium,high,Spring Boot,React,Redis,Kubernetes,JUnit
+marketplace_app,17,medium,8,low,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+chat_application,14,medium,17,high,low,Node.js,React,MongoDB,AWS,Jest
+chat_application,14,medium,9,low,high,Django,Angular,Redis,Kubernetes,Jest
+fintech_platform,19,high,17,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,PyTest
+startup_mvp,4,low,11,medium,medium,FastAPI,Vue,SQLite,Heroku,Jest
+data_dashboard,14,high,17,low,medium,Django,Angular,PostgreSQL,Kubernetes,PyTest
+video_platform,15,low,4,low,medium,Flask,React,SQLite,Heroku,Selenium
+healthcare_app,14,medium,16,low,medium,FastAPI,Angular,MongoDB,Kubernetes,Selenium
+blog_platform,16,medium,24,low,medium,FastAPI,React,PostgreSQL,AWS,Selenium
+recommendation_engine,9,high,14,low,medium,Spring Boot,Svelte,SQLite,Kubernetes,JUnit
+streaming_service,18,low,17,medium,low,Node.js,React,MongoDB,Heroku,Jest
+healthcare_app,14,medium,4,medium,low,Node.js,Angular,MySQL,Kubernetes,Jest
+data_dashboard,11,medium,19,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+analytics_tool,1,medium,21,medium,high,Node.js,Angular,PostgreSQL,Heroku,Jest
+iot_platform,14,low,1,high,low,FastAPI,React,PostgreSQL,Heroku,Jest
+gaming_backend,18,medium,6,medium,low,Node.js,React,MongoDB,Kubernetes,Jest
+api_service,12,high,14,low,high,Django,React,PostgreSQL,AWS,Selenium
+marketplace_app,5,medium,24,low,low,Spring Boot,Vue,SQLite,Heroku,JUnit
+fintech_platform,5,medium,20,medium,low,Flask,React,SQLite,Heroku,Jest
+analytics_tool,12,medium,17,high,low,Django,React,PostgreSQL,AWS,Jest
+recommendation_engine,3,medium,3,medium,low,Django,Svelte,MongoDB,Docker,JUnit
+iot_platform,3,medium,22,medium,high,Flask,Angular,PostgreSQL,Kubernetes,JUnit
+microservices,8,low,24,medium,medium,FastAPI,Vue,SQLite,Heroku,PyTest
+ecommerce,9,high,20,low,low,Flask,Svelte,SQLite,AWS,Selenium
+data_dashboard,8,high,15,low,medium,Django,Svelte,MySQL,Heroku,PyTest
+recommendation_engine,6,medium,14,low,medium,Spring Boot,React,SQLite,AWS,JUnit
+microservices,7,medium,1,high,high,Flask,React,PostgreSQL,Heroku,PyTest
+booking_system,8,medium,23,low,medium,Flask,React,Redis,AWS,Selenium
+booking_system,20,low,22,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+blog_platform,10,medium,7,low,high,Django,Vue,PostgreSQL,AWS,PyTest
+web_app,11,high,12,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+task_manager,17,low,20,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+web_app,4,low,12,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+weather_api,5,medium,9,medium,high,FastAPI,React,PostgreSQL,Docker,PyTest
+weather_api,3,high,23,high,high,Django,React,PostgreSQL,Kubernetes,Jest
+content_management,10,high,7,medium,high,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+realtime_app,12,high,13,medium,low,Node.js,Angular,Redis,AWS,Jest
+recommendation_engine,20,low,23,low,medium,FastAPI,Angular,MySQL,Heroku,Selenium
+streaming_service,17,medium,13,high,high,Spring Boot,React,MongoDB,Kubernetes,JUnit
+fintech_platform,4,low,12,medium,low,Flask,Svelte,MySQL,Heroku,Selenium
+crm_system,16,high,5,low,low,Node.js,React,MongoDB,Kubernetes,Jest
+gaming_backend,8,medium,15,high,medium,Node.js,Vue,MongoDB,AWS,Jest
+inventory_system,19,medium,17,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+fintech_platform,10,low,17,medium,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+social_network,7,medium,5,low,high,Node.js,Angular,PostgreSQL,Heroku,Jest
+analytics_tool,14,low,12,medium,low,Flask,Angular,MySQL,Heroku,Selenium
+data_dashboard,3,high,13,low,medium,Spring Boot,React,Redis,AWS,JUnit
+content_management,2,medium,1,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,PyTest
+task_manager,7,low,19,high,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+weather_api,4,high,22,low,low,Node.js,None,PostgreSQL,AWS,Jest
+content_management,7,low,6,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+recommendation_engine,2,low,12,low,medium,Flask,Svelte,MySQL,Heroku,Jest
+startup_mvp,1,medium,12,low,medium,Spring Boot,Angular,MySQL,AWS,JUnit
+api_service,14,high,2,medium,medium,FastAPI,React,MySQL,Kubernetes,Selenium
+gaming_backend,3,low,21,low,medium,Node.js,Vue,Redis,Heroku,Jest
+analytics_tool,3,high,16,high,high,Django,React,PostgreSQL,AWS,Jest
+recommendation_engine,18,medium,19,low,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+analytics_tool,2,low,11,low,low,Flask,Vue,SQLite,Heroku,PyTest
+mobile_api,20,high,15,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,19,high,14,high,medium,Node.js,Angular,MongoDB,AWS,Jest
+marketplace_app,10,low,23,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+api_service,1,medium,7,low,low,Flask,React,SQLite,Kubernetes,PyTest
+streaming_service,11,high,15,low,low,Node.js,Angular,MongoDB,AWS,Jest
+education_portal,2,medium,2,medium,high,FastAPI,Svelte,PostgreSQL,Kubernetes,PyTest
+booking_system,8,low,10,medium,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+realtime_app,8,medium,8,medium,medium,Node.js,Angular,MongoDB,Docker,Jest
+startup_mvp,5,high,22,low,medium,Flask,React,SQLite,Kubernetes,Jest
+data_dashboard,11,high,5,high,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+chat_application,18,high,11,high,low,Node.js,Angular,Redis,Kubernetes,Jest
+marketplace_app,15,high,16,low,medium,Spring Boot,Angular,SQLite,AWS,JUnit
+recommendation_engine,13,high,24,low,low,Spring Boot,Angular,Redis,AWS,JUnit
+ecommerce,13,high,6,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+ecommerce,6,high,14,medium,high,FastAPI,Vue,PostgreSQL,Kubernetes,Selenium
+startup_mvp,18,low,5,medium,medium,Flask,Angular,SQLite,Heroku,PyTest
+microservices,20,medium,4,low,low,FastAPI,Angular,MongoDB,AWS,Jest
+weather_api,6,low,22,low,low,Flask,React,MySQL,Heroku,Jest
+marketplace_app,15,medium,18,high,low,Flask,Angular,PostgreSQL,Kubernetes,Selenium
+education_portal,8,low,20,medium,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+video_platform,6,low,5,high,medium,Flask,Svelte,PostgreSQL,Heroku,Selenium
+web_app,20,medium,6,low,medium,Flask,React,PostgreSQL,Kubernetes,PyTest
+booking_system,6,medium,21,high,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+enterprise_app,12,low,6,medium,low,FastAPI,Angular,MySQL,Heroku,JUnit
+blog_platform,15,high,9,medium,low,FastAPI,React,SQLite,AWS,Selenium
+video_platform,19,high,1,medium,high,Django,Angular,PostgreSQL,AWS,Selenium
+fintech_platform,19,high,3,low,medium,Flask,React,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,14,low,24,low,high,Django,None,PostgreSQL,Heroku,Jest
+streaming_service,15,medium,10,medium,high,Django,Angular,MongoDB,AWS,Jest
+streaming_service,20,low,10,high,high,Spring Boot,Angular,Redis,Heroku,JUnit
+video_platform,9,medium,9,low,medium,Flask,Vue,Redis,Kubernetes,Selenium
+mobile_api,1,medium,16,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+analytics_tool,4,medium,7,low,medium,Node.js,Angular,MongoDB,Kubernetes,Jest
+healthcare_app,4,medium,1,medium,low,Spring Boot,React,Redis,Docker,JUnit
+machine_learning_api,14,medium,5,low,medium,FastAPI,None,PostgreSQL,Kubernetes,PyTest
+machine_learning_api,17,low,17,high,medium,FastAPI,None,PostgreSQL,Heroku,Jest
+streaming_service,3,low,7,high,low,Node.js,Svelte,Redis,Heroku,Jest
+blog_platform,1,low,10,low,low,FastAPI,Svelte,MySQL,Heroku,Jest
+blog_platform,12,high,2,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+ecommerce,20,medium,9,low,low,Flask,Angular,Redis,Kubernetes,Selenium
+task_manager,1,medium,7,high,low,Flask,Angular,PostgreSQL,Heroku,PyTest
+recommendation_engine,20,medium,11,high,high,Django,React,PostgreSQL,Kubernetes,Jest
+microservices,17,medium,15,low,low,Flask,Angular,Redis,AWS,Selenium
+streaming_service,20,medium,9,low,medium,Node.js,Angular,MongoDB,Kubernetes,Jest
+iot_platform,2,low,12,low,medium,Flask,Vue,MySQL,Heroku,Jest
+blog_platform,9,high,12,low,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+weather_api,10,high,17,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+crm_system,13,high,22,high,low,Django,React,PostgreSQL,AWS,JUnit
+content_management,6,medium,6,low,medium,Django,React,Redis,AWS,JUnit
+machine_learning_api,15,medium,1,high,medium,Flask,None,PostgreSQL,AWS,Jest
+mobile_api,7,medium,9,high,low,FastAPI,Vue,PostgreSQL,Docker,Selenium
+enterprise_app,19,medium,23,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+web_app,14,medium,21,medium,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+social_network,14,low,13,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+realtime_app,15,high,7,medium,high,Django,Angular,Redis,AWS,Jest
+social_network,18,low,13,medium,low,FastAPI,React,MySQL,Heroku,Selenium
+content_management,17,low,18,high,high,Django,React,PostgreSQL,Heroku,Jest
+notification_service,16,high,20,low,medium,Node.js,Angular,Redis,Kubernetes,Jest
+data_dashboard,18,high,13,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+blog_platform,14,high,4,medium,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+microservices,17,low,21,low,medium,FastAPI,Angular,MySQL,Heroku,PyTest
+api_service,20,high,11,low,high,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+chat_application,17,medium,8,low,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+startup_mvp,2,medium,24,high,medium,Node.js,React,PostgreSQL,Docker,Jest
+social_network,6,high,13,low,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+ecommerce,8,high,11,medium,low,Django,React,PostgreSQL,Docker,Selenium
+education_portal,14,high,24,medium,medium,Flask,React,PostgreSQL,AWS,Jest
+analytics_tool,2,high,14,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+data_dashboard,15,low,17,high,medium,FastAPI,React,PostgreSQL,Heroku,Selenium
+mobile_api,11,high,13,high,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+startup_mvp,4,low,4,high,medium,Flask,Svelte,PostgreSQL,Heroku,JUnit
+education_portal,5,high,17,medium,low,FastAPI,Svelte,PostgreSQL,Docker,JUnit
+education_portal,20,low,15,high,high,Django,React,PostgreSQL,Heroku,JUnit
+recommendation_engine,15,high,12,low,low,FastAPI,Angular,MySQL,AWS,PyTest
+mobile_api,15,low,15,high,medium,Flask,Angular,PostgreSQL,Heroku,Jest
+marketplace_app,14,low,18,medium,high,Django,React,PostgreSQL,Heroku,Selenium
+booking_system,19,low,1,high,medium,FastAPI,React,PostgreSQL,Heroku,Jest
+realtime_app,6,low,21,low,low,Node.js,Vue,Redis,Heroku,Jest
+streaming_service,13,low,1,medium,high,Spring Boot,Angular,MongoDB,Heroku,JUnit
+api_service,1,high,8,high,low,FastAPI,None,PostgreSQL,Kubernetes,Selenium
+weather_api,18,high,16,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+microservices,6,medium,20,low,low,Flask,Angular,MongoDB,AWS,PyTest
+startup_mvp,9,low,10,high,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+web_app,18,low,7,low,medium,Flask,React,MySQL,Heroku,PyTest
+crm_system,13,low,17,high,medium,Flask,React,PostgreSQL,Heroku,Jest
+inventory_system,20,low,13,low,medium,Flask,React,SQLite,Heroku,JUnit
+video_platform,15,high,11,low,medium,Spring Boot,Angular,MySQL,AWS,JUnit
+video_platform,12,medium,11,low,low,Django,Angular,SQLite,AWS,Selenium
+notification_service,19,low,21,medium,low,Node.js,React,SQLite,Heroku,Jest
+machine_learning_api,7,high,16,high,medium,Flask,React,PostgreSQL,Kubernetes,Selenium
+fintech_platform,4,low,20,high,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+education_portal,18,high,4,low,medium,Flask,Angular,PostgreSQL,AWS,PyTest
+content_management,2,high,19,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+marketplace_app,9,high,18,high,medium,FastAPI,Vue,PostgreSQL,AWS,Selenium
+microservices,3,low,12,low,medium,FastAPI,Vue,SQLite,Heroku,PyTest
+streaming_service,5,high,15,medium,high,Node.js,Svelte,MongoDB,Docker,Jest
+weather_api,3,low,23,high,medium,Flask,None,PostgreSQL,Heroku,PyTest
+education_portal,14,low,15,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+ecommerce,2,low,4,low,low,Flask,Svelte,MySQL,Heroku,Selenium
+crm_system,17,high,15,low,low,FastAPI,Angular,MySQL,Kubernetes,Selenium
+task_manager,2,low,9,low,medium,FastAPI,Svelte,MySQL,Heroku,JUnit
+streaming_service,3,medium,21,medium,high,Node.js,React,Redis,AWS,Jest
+recommendation_engine,9,low,15,low,medium,Flask,Svelte,SQLite,Heroku,Jest
+analytics_tool,4,medium,9,medium,low,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,1,low,18,low,medium,Flask,React,MySQL,Heroku,PyTest
+startup_mvp,6,low,11,low,medium,Flask,Vue,SQLite,Heroku,JUnit
+ecommerce,12,medium,4,medium,low,Django,Angular,PostgreSQL,Kubernetes,Selenium
+startup_mvp,18,medium,7,medium,medium,Node.js,React,SQLite,Kubernetes,Jest
+inventory_system,16,medium,13,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+enterprise_app,2,medium,4,medium,low,Node.js,Vue,Redis,Heroku,Jest
+healthcare_app,9,medium,21,medium,low,Flask,Vue,SQLite,AWS,Selenium
+weather_api,20,medium,23,low,high,Django,None,PostgreSQL,AWS,Jest
+notification_service,12,medium,3,medium,high,Django,React,PostgreSQL,AWS,PyTest
+recommendation_engine,20,low,24,high,low,Flask,React,PostgreSQL,Heroku,Jest
+social_network,12,high,6,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+api_service,14,high,23,high,low,Flask,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,17,high,19,medium,low,Node.js,Angular,Redis,Kubernetes,Jest
+fintech_platform,15,medium,22,low,medium,Django,React,PostgreSQL,AWS,JUnit
+enterprise_app,6,medium,22,medium,high,Spring Boot,Angular,PostgreSQL,Docker,JUnit
+crm_system,13,high,16,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+startup_mvp,8,medium,7,high,medium,Node.js,Svelte,PostgreSQL,Heroku,Jest
+microservices,10,low,13,medium,low,FastAPI,Svelte,MySQL,Heroku,JUnit
+video_platform,3,medium,24,medium,high,Django,Svelte,PostgreSQL,Heroku,Selenium
+streaming_service,7,medium,10,medium,medium,Node.js,Svelte,Redis,AWS,Jest
+api_service,11,medium,8,high,low,FastAPI,React,PostgreSQL,AWS,PyTest
+ecommerce,3,high,14,high,low,FastAPI,Svelte,PostgreSQL,AWS,Selenium
+video_platform,15,high,7,medium,medium,Flask,Angular,SQLite,AWS,Selenium
+weather_api,5,high,14,low,low,Spring Boot,None,Redis,Heroku,JUnit
+machine_learning_api,5,high,21,high,high,FastAPI,React,PostgreSQL,AWS,PyTest
+fintech_platform,5,medium,2,high,high,Spring Boot,React,PostgreSQL,Docker,JUnit
+weather_api,13,low,13,low,high,Spring Boot,None,PostgreSQL,Heroku,JUnit
+mobile_api,12,high,8,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,JUnit
+education_portal,15,high,18,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+fintech_platform,7,high,21,medium,high,Node.js,Angular,PostgreSQL,Heroku,Jest
+analytics_tool,7,low,19,low,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+mobile_api,14,high,15,medium,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+fintech_platform,20,low,7,low,high,Django,Angular,PostgreSQL,Heroku,JUnit
+startup_mvp,18,low,20,high,low,FastAPI,React,PostgreSQL,Heroku,PyTest
+content_management,9,high,3,low,low,Spring Boot,React,MongoDB,AWS,JUnit
+crm_system,20,low,13,low,low,Flask,Angular,SQLite,Heroku,JUnit
+data_dashboard,13,high,24,high,low,FastAPI,Angular,PostgreSQL,AWS,PyTest
+social_network,13,high,8,medium,low,Node.js,Angular,Redis,Kubernetes,Jest
+data_dashboard,7,medium,19,high,medium,Django,Vue,PostgreSQL,Docker,PyTest
+weather_api,9,high,4,medium,high,Django,React,PostgreSQL,AWS,JUnit
+analytics_tool,4,medium,9,high,high,Django,Svelte,PostgreSQL,Heroku,Selenium
+microservices,13,low,20,medium,low,FastAPI,Angular,SQLite,Heroku,Selenium
+content_management,19,high,22,low,low,FastAPI,React,MongoDB,Kubernetes,JUnit
+inventory_system,5,low,18,low,low,Flask,Vue,SQLite,Heroku,Jest
+inventory_system,1,high,14,high,high,Django,Vue,PostgreSQL,Kubernetes,Selenium
+weather_api,15,medium,1,medium,low,Spring Boot,React,MongoDB,Kubernetes,JUnit
+chat_application,3,medium,11,high,high,Node.js,React,Redis,Kubernetes,Jest
+data_dashboard,12,high,3,medium,low,Django,React,SQLite,Kubernetes,PyTest
+education_portal,1,high,10,medium,high,Spring Boot,Svelte,PostgreSQL,Docker,JUnit
+iot_platform,19,medium,17,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+marketplace_app,4,medium,21,medium,low,Node.js,Vue,PostgreSQL,AWS,Jest
+notification_service,12,low,12,low,low,Node.js,Angular,SQLite,Heroku,Jest
+blog_platform,7,medium,4,low,low,Flask,Angular,Redis,Docker,Selenium
+web_app,20,medium,13,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+notification_service,8,medium,9,high,high,Node.js,React,PostgreSQL,Kubernetes,Jest
+enterprise_app,14,medium,17,low,low,Django,React,MySQL,AWS,PyTest
+marketplace_app,14,low,8,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+crm_system,9,high,1,high,high,Django,Vue,PostgreSQL,Kubernetes,PyTest
+social_network,19,high,20,low,medium,Spring Boot,React,SQLite,AWS,JUnit
+task_manager,4,high,24,low,medium,Django,Svelte,Redis,AWS,JUnit
+content_management,10,high,17,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+marketplace_app,16,high,5,medium,low,FastAPI,Angular,SQLite,Kubernetes,Selenium
+chat_application,8,high,7,high,low,Node.js,React,Redis,AWS,Jest
+task_manager,17,high,20,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+web_app,4,high,22,high,high,FastAPI,React,PostgreSQL,AWS,Jest
+startup_mvp,12,medium,21,high,low,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+crm_system,5,medium,4,medium,high,Django,Vue,PostgreSQL,Kubernetes,PyTest
+fintech_platform,9,high,16,high,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+startup_mvp,14,high,17,low,low,Spring Boot,React,MySQL,Kubernetes,JUnit
+video_platform,11,low,1,high,medium,FastAPI,React,PostgreSQL,Heroku,Selenium
+notification_service,11,high,18,medium,low,Node.js,React,MongoDB,AWS,Jest
+api_service,1,medium,13,medium,low,FastAPI,React,Redis,Docker,JUnit
+social_network,1,medium,3,low,medium,Spring Boot,Vue,MySQL,Kubernetes,JUnit
+education_portal,10,medium,9,medium,high,FastAPI,Svelte,PostgreSQL,Kubernetes,Selenium
+chat_application,8,medium,23,high,medium,Node.js,React,MongoDB,Kubernetes,Jest
+gaming_backend,12,high,11,low,medium,Node.js,Angular,Redis,Kubernetes,Jest
+startup_mvp,12,high,6,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,JUnit
+weather_api,11,low,16,medium,high,Spring Boot,None,PostgreSQL,Heroku,JUnit
+gaming_backend,4,low,7,low,medium,Node.js,Vue,Redis,Heroku,Jest
+content_management,6,medium,2,high,medium,FastAPI,Svelte,PostgreSQL,Kubernetes,Selenium
+microservices,8,low,24,low,high,Flask,Vue,PostgreSQL,Heroku,Jest
+inventory_system,6,low,13,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+fintech_platform,13,low,21,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+startup_mvp,12,medium,5,high,low,Django,Angular,PostgreSQL,Kubernetes,PyTest
+data_dashboard,9,high,13,medium,low,Spring Boot,Vue,MongoDB,Kubernetes,JUnit
+startup_mvp,12,medium,19,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+marketplace_app,14,low,5,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+video_platform,15,high,12,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+web_app,20,high,10,medium,high,Django,Angular,PostgreSQL,Kubernetes,Jest
+blog_platform,2,medium,9,medium,low,Flask,Angular,PostgreSQL,Kubernetes,Jest
+crm_system,10,low,12,high,medium,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+analytics_tool,16,low,15,low,medium,FastAPI,Angular,MySQL,Heroku,JUnit
+chat_application,1,medium,21,high,low,Node.js,React,Redis,Heroku,Jest
+fintech_platform,17,high,13,low,medium,Flask,React,MongoDB,Kubernetes,PyTest
+booking_system,10,high,24,high,low,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+blog_platform,7,medium,21,high,low,Node.js,Angular,PostgreSQL,Heroku,Jest
+analytics_tool,5,high,18,medium,low,Spring Boot,Vue,MySQL,Docker,JUnit
+notification_service,14,high,3,high,low,Node.js,Angular,PostgreSQL,AWS,Jest
+gaming_backend,11,high,24,high,medium,Node.js,React,MongoDB,AWS,Jest
+chat_application,7,low,23,high,high,Node.js,Svelte,Redis,Heroku,Jest
+healthcare_app,14,high,13,medium,low,Spring Boot,Angular,SQLite,Kubernetes,JUnit
+realtime_app,14,high,14,medium,medium,Node.js,React,Redis,Kubernetes,Jest
+notification_service,6,high,21,high,medium,Node.js,Vue,PostgreSQL,AWS,Jest
+fintech_platform,12,medium,20,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+data_dashboard,14,high,13,medium,high,Django,React,PostgreSQL,Kubernetes,JUnit
+weather_api,8,low,20,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+social_network,6,low,16,low,medium,Flask,Svelte,MySQL,Heroku,Selenium
+data_dashboard,17,medium,12,medium,low,Django,React,PostgreSQL,Kubernetes,Jest
+education_portal,8,medium,19,high,low,Flask,Svelte,PostgreSQL,Kubernetes,Selenium
+mobile_api,13,medium,8,medium,low,Django,Angular,Redis,AWS,PyTest
+content_management,17,medium,19,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+chat_application,8,medium,14,medium,medium,Node.js,Angular,Redis,Heroku,Jest
+ecommerce,20,high,8,medium,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+microservices,2,low,20,high,low,FastAPI,Vue,PostgreSQL,Heroku,Jest
+mobile_api,10,high,19,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+chat_application,12,low,22,low,medium,Node.js,React,Redis,Heroku,Jest
+api_service,13,low,8,low,medium,Flask,None,SQLite,Heroku,Jest
+analytics_tool,15,low,3,medium,high,Django,Angular,PostgreSQL,Heroku,Jest
+chat_application,7,low,18,high,medium,Node.js,Svelte,Redis,Heroku,Jest
+realtime_app,5,high,17,high,medium,Node.js,Svelte,Redis,AWS,Jest
+blog_platform,6,low,14,high,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+microservices,13,high,12,low,medium,FastAPI,React,MySQL,Kubernetes,JUnit
+healthcare_app,20,medium,11,medium,medium,Spring Boot,React,Redis,AWS,JUnit
+recommendation_engine,20,medium,13,low,medium,Flask,Angular,SQLite,Kubernetes,Selenium
+education_portal,9,low,10,high,low,Flask,Vue,PostgreSQL,Heroku,Selenium
+mobile_api,6,low,17,high,low,Flask,Vue,PostgreSQL,Heroku,PyTest
+api_service,5,high,5,medium,medium,FastAPI,None,MySQL,Heroku,Selenium
+fintech_platform,19,high,13,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,11,high,10,high,low,Node.js,React,Redis,AWS,Jest
+education_portal,13,high,24,high,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+data_dashboard,15,medium,9,medium,low,Spring Boot,Angular,MySQL,Kubernetes,JUnit
+blog_platform,18,medium,3,low,medium,Flask,React,MySQL,AWS,JUnit
+web_app,12,low,11,medium,low,FastAPI,React,MySQL,Heroku,JUnit
+gaming_backend,12,high,11,medium,low,Node.js,Angular,MongoDB,AWS,Jest
+fintech_platform,16,high,10,medium,low,Spring Boot,Angular,SQLite,Kubernetes,JUnit
+healthcare_app,8,high,20,low,medium,Spring Boot,Vue,MongoDB,Kubernetes,JUnit
+realtime_app,20,high,1,high,medium,Node.js,Angular,Redis,AWS,Jest
+enterprise_app,5,high,8,high,low,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+content_management,10,low,16,low,medium,Flask,Vue,MySQL,Heroku,Selenium
+task_manager,6,high,11,high,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+iot_platform,2,low,14,low,low,Flask,Svelte,MySQL,Heroku,Selenium
+content_management,6,high,13,high,low,Django,Vue,PostgreSQL,AWS,Selenium
+booking_system,12,medium,8,high,low,Django,React,PostgreSQL,Kubernetes,PyTest
+mobile_api,8,medium,18,medium,high,Flask,Angular,PostgreSQL,Kubernetes,Jest
+enterprise_app,12,medium,22,medium,medium,Django,Angular,Redis,Kubernetes,Selenium
+video_platform,16,medium,21,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+healthcare_app,8,medium,3,medium,medium,Node.js,Vue,MySQL,Heroku,Jest
+microservices,9,medium,9,low,high,FastAPI,Angular,PostgreSQL,AWS,Selenium
+inventory_system,10,low,5,high,medium,Flask,Svelte,PostgreSQL,Heroku,PyTest
+booking_system,7,high,13,low,medium,Spring Boot,React,MongoDB,AWS,JUnit
+web_app,11,medium,17,high,medium,Flask,Angular,PostgreSQL,AWS,PyTest
+marketplace_app,4,high,20,medium,high,Django,Vue,PostgreSQL,Heroku,Selenium
+healthcare_app,4,low,20,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+enterprise_app,13,medium,19,medium,high,Django,React,PostgreSQL,Kubernetes,Jest
+ecommerce,9,medium,5,low,medium,Django,Svelte,Redis,AWS,Selenium
+healthcare_app,4,high,7,medium,low,Node.js,Angular,PostgreSQL,AWS,Jest
+crm_system,4,medium,3,low,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+mobile_api,14,low,22,medium,low,FastAPI,React,SQLite,Heroku,JUnit
+data_dashboard,9,low,3,low,high,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+notification_service,17,medium,16,high,low,Node.js,React,PostgreSQL,AWS,Jest
+content_management,18,medium,14,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+api_service,18,high,12,medium,medium,Flask,None,PostgreSQL,Kubernetes,PyTest
+startup_mvp,20,low,1,medium,low,Flask,Angular,SQLite,Heroku,Jest
+social_network,3,low,14,high,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+chat_application,6,high,6,high,medium,Node.js,React,MongoDB,Kubernetes,Jest
+marketplace_app,10,medium,19,low,low,Node.js,Angular,MongoDB,AWS,Jest
+enterprise_app,17,medium,22,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+streaming_service,4,low,7,medium,high,Node.js,Svelte,Redis,Heroku,Jest
+mobile_api,14,medium,1,high,low,Flask,React,PostgreSQL,AWS,Selenium
+ecommerce,3,medium,6,high,low,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+analytics_tool,2,low,15,high,medium,Flask,Svelte,PostgreSQL,Heroku,Selenium
+chat_application,18,low,11,medium,high,Spring Boot,Angular,MongoDB,Heroku,JUnit
+gaming_backend,11,low,7,low,low,Node.js,Angular,MongoDB,Heroku,Jest
+analytics_tool,20,medium,23,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+enterprise_app,19,high,1,high,medium,Django,React,PostgreSQL,Kubernetes,Jest
+blog_platform,6,medium,15,high,high,FastAPI,Vue,PostgreSQL,Docker,Jest
+data_dashboard,10,low,10,medium,low,FastAPI,Svelte,MySQL,Heroku,JUnit
+microservices,7,low,13,medium,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+notification_service,19,low,11,medium,low,Node.js,React,SQLite,Heroku,Jest
+microservices,20,medium,2,medium,medium,FastAPI,React,SQLite,AWS,PyTest
+video_platform,2,high,17,high,low,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+web_app,7,medium,2,medium,high,Django,React,PostgreSQL,AWS,Jest
+microservices,20,medium,14,high,medium,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+education_portal,6,medium,15,low,medium,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+microservices,17,medium,4,low,high,Django,Angular,PostgreSQL,AWS,Selenium
+web_app,4,low,7,low,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+web_app,5,high,20,high,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+weather_api,11,low,18,medium,medium,FastAPI,React,MySQL,Heroku,Selenium
+task_manager,2,high,18,low,low,FastAPI,Vue,MongoDB,Heroku,Selenium
+recommendation_engine,11,low,14,high,low,FastAPI,React,PostgreSQL,Heroku,PyTest
+machine_learning_api,18,high,10,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,17,low,7,low,low,Node.js,React,Redis,Heroku,Jest
+notification_service,2,low,17,low,high,Node.js,Vue,PostgreSQL,Heroku,Jest
+content_management,4,low,22,high,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+recommendation_engine,18,medium,2,medium,medium,Django,React,MongoDB,Kubernetes,Selenium
+mobile_api,3,low,21,high,low,Flask,Svelte,PostgreSQL,Heroku,Jest
+fintech_platform,3,high,7,low,low,Django,Vue,SQLite,Kubernetes,Jest
+blog_platform,20,high,22,low,medium,Django,React,MongoDB,AWS,Selenium
+recommendation_engine,9,medium,21,medium,high,FastAPI,React,PostgreSQL,AWS,PyTest
+notification_service,11,high,3,high,medium,Node.js,Angular,PostgreSQL,AWS,Jest
+gaming_backend,4,medium,10,low,medium,Node.js,React,Redis,Docker,Jest
+content_management,2,low,3,low,low,Flask,Svelte,SQLite,Heroku,JUnit
+booking_system,11,medium,4,low,medium,Spring Boot,React,MySQL,Kubernetes,JUnit
+gaming_backend,9,high,16,medium,high,Node.js,React,Redis,AWS,Jest
+machine_learning_api,19,high,2,low,high,Django,None,PostgreSQL,Kubernetes,JUnit
+marketplace_app,11,high,6,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+analytics_tool,13,medium,13,high,medium,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+content_management,2,low,11,high,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+task_manager,17,medium,6,high,low,FastAPI,React,PostgreSQL,AWS,PyTest
+data_dashboard,16,low,15,high,low,FastAPI,React,PostgreSQL,Heroku,Jest
+crm_system,14,medium,17,medium,low,FastAPI,React,MongoDB,Kubernetes,JUnit
+streaming_service,10,high,19,low,high,Node.js,Vue,MongoDB,Kubernetes,Jest
+analytics_tool,8,low,17,low,medium,Flask,Svelte,MySQL,Heroku,Jest
+analytics_tool,11,medium,18,low,medium,Flask,Angular,MongoDB,AWS,Jest
+fintech_platform,13,low,10,medium,high,Django,Angular,PostgreSQL,Heroku,JUnit
+microservices,4,low,19,low,medium,Flask,Svelte,MySQL,Heroku,Selenium
+iot_platform,10,high,20,low,low,Node.js,React,MongoDB,Kubernetes,Jest
+crm_system,12,medium,4,low,medium,FastAPI,Angular,MongoDB,Kubernetes,PyTest
+web_app,8,medium,13,low,low,Node.js,React,MySQL,Docker,Jest
+chat_application,13,medium,14,high,medium,Node.js,React,Redis,AWS,Jest
+crm_system,9,high,3,medium,medium,Spring Boot,Angular,MySQL,AWS,JUnit
+crm_system,17,medium,9,high,medium,Flask,Angular,PostgreSQL,AWS,Selenium
+weather_api,8,low,11,high,low,Flask,React,PostgreSQL,Heroku,Selenium
+ecommerce,3,low,5,low,low,FastAPI,Vue,MySQL,Heroku,Selenium
+enterprise_app,16,high,7,medium,low,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+web_app,15,low,12,high,medium,Flask,Angular,PostgreSQL,Heroku,PyTest
+healthcare_app,4,medium,24,medium,high,Flask,Svelte,PostgreSQL,Kubernetes,Selenium
+chat_application,3,low,14,high,low,Node.js,Svelte,Redis,Heroku,Jest
+social_network,6,low,6,low,medium,FastAPI,Svelte,SQLite,Heroku,Selenium
+data_dashboard,12,high,1,low,medium,Django,Angular,MongoDB,AWS,PyTest
+analytics_tool,14,medium,5,high,medium,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+api_service,2,medium,7,medium,low,FastAPI,None,MySQL,Kubernetes,JUnit
+data_dashboard,7,high,12,high,low,Django,Vue,PostgreSQL,AWS,Selenium
+enterprise_app,12,low,16,low,high,Django,React,PostgreSQL,Heroku,PyTest
+mobile_api,10,medium,3,high,high,Django,Angular,PostgreSQL,AWS,PyTest
+marketplace_app,13,high,6,low,medium,Node.js,Angular,MongoDB,Kubernetes,Jest
+data_dashboard,8,low,23,low,high,Flask,Vue,PostgreSQL,Heroku,Jest
+chat_application,3,low,23,medium,high,Node.js,Svelte,MongoDB,Heroku,Jest
+gaming_backend,4,high,12,low,low,Node.js,Svelte,MongoDB,Heroku,Jest
+gaming_backend,20,high,8,low,low,Node.js,Angular,Redis,Kubernetes,Jest
+machine_learning_api,18,medium,16,medium,low,Flask,None,SQLite,AWS,Jest
+healthcare_app,18,medium,2,medium,medium,Django,React,MongoDB,AWS,Selenium
+startup_mvp,4,high,12,medium,high,Flask,Angular,PostgreSQL,Kubernetes,PyTest
+chat_application,3,high,20,low,low,Node.js,React,Redis,Heroku,Jest
+healthcare_app,20,medium,11,medium,high,Django,Angular,PostgreSQL,AWS,Selenium
+notification_service,19,low,7,low,low,Node.js,React,SQLite,Heroku,Jest
+education_portal,18,high,15,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Jest
+healthcare_app,6,high,20,medium,high,Django,Svelte,PostgreSQL,Docker,Selenium
+startup_mvp,7,medium,23,low,medium,Node.js,Angular,MySQL,Docker,Jest
+social_network,3,medium,23,medium,high,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+task_manager,13,high,18,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+recommendation_engine,11,low,12,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+ecommerce,13,high,22,low,medium,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+blog_platform,1,high,24,medium,high,FastAPI,React,PostgreSQL,AWS,JUnit
+chat_application,3,low,23,medium,high,Node.js,Vue,MongoDB,Heroku,Jest
+streaming_service,12,low,6,medium,medium,Node.js,React,MongoDB,Heroku,Jest
+data_dashboard,15,low,17,medium,medium,Flask,Angular,MySQL,Heroku,JUnit
+content_management,8,medium,17,low,medium,FastAPI,React,MongoDB,Heroku,Selenium
+realtime_app,13,high,8,high,high,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+inventory_system,8,low,7,high,medium,Flask,Svelte,PostgreSQL,Heroku,PyTest
+recommendation_engine,13,medium,24,low,low,Django,React,MySQL,Kubernetes,Jest
+gaming_backend,13,high,23,medium,medium,Node.js,React,Redis,Kubernetes,Jest
+microservices,15,high,5,medium,low,Flask,Angular,MySQL,Kubernetes,Jest
+api_service,7,high,1,medium,high,Flask,None,PostgreSQL,Kubernetes,Selenium
+mobile_api,1,medium,12,high,high,Django,Svelte,PostgreSQL,Heroku,Selenium
+marketplace_app,5,medium,2,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+notification_service,16,low,13,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+social_network,5,medium,7,low,medium,Node.js,React,Redis,Docker,Jest
+recommendation_engine,10,high,19,low,medium,Spring Boot,Angular,MySQL,AWS,JUnit
+chat_application,12,high,20,medium,medium,Node.js,React,MongoDB,Kubernetes,Jest
+crm_system,11,high,5,low,medium,Spring Boot,React,Redis,AWS,JUnit
+task_manager,15,medium,8,high,low,Django,React,PostgreSQL,AWS,JUnit
+analytics_tool,10,low,15,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+gaming_backend,3,low,3,low,high,Node.js,Svelte,MongoDB,Heroku,Jest
+fintech_platform,13,medium,2,high,low,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+social_network,11,low,10,low,high,Django,React,PostgreSQL,Heroku,Selenium
+api_service,18,low,13,high,high,Django,None,PostgreSQL,Heroku,PyTest
+blog_platform,5,low,2,high,medium,Flask,Svelte,PostgreSQL,Heroku,JUnit
+analytics_tool,12,low,10,medium,medium,FastAPI,React,SQLite,Heroku,Selenium
+ecommerce,7,low,18,high,low,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+chat_application,5,high,5,medium,medium,Node.js,React,MongoDB,Kubernetes,Jest
+gaming_backend,5,high,9,high,medium,Node.js,Svelte,Redis,Kubernetes,Jest
+recommendation_engine,12,high,2,low,low,FastAPI,React,MongoDB,Kubernetes,Jest
+realtime_app,11,medium,23,low,low,Node.js,React,MongoDB,AWS,Jest
+weather_api,14,high,12,low,low,Flask,None,PostgreSQL,Kubernetes,PyTest
+inventory_system,17,medium,17,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+chat_application,8,high,5,high,low,Node.js,Svelte,MongoDB,AWS,Jest
+enterprise_app,6,medium,4,medium,high,FastAPI,Vue,PostgreSQL,Docker,JUnit
+startup_mvp,20,high,11,low,low,FastAPI,Angular,Redis,Kubernetes,PyTest
+video_platform,9,medium,1,low,medium,Flask,Svelte,Redis,Kubernetes,Selenium
+ecommerce,9,low,6,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+chat_application,9,medium,1,medium,medium,Node.js,Svelte,MongoDB,Kubernetes,Jest
+fintech_platform,14,medium,19,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+analytics_tool,15,high,8,high,low,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+marketplace_app,12,medium,13,high,medium,FastAPI,Angular,PostgreSQL,Kubernetes,Selenium
+streaming_service,4,medium,6,high,low,Node.js,Svelte,MongoDB,Kubernetes,Jest
+iot_platform,1,medium,9,high,low,FastAPI,Vue,PostgreSQL,Kubernetes,PyTest
+data_dashboard,12,low,8,high,high,Django,React,PostgreSQL,Heroku,Jest
+notification_service,7,low,24,high,high,Node.js,Svelte,PostgreSQL,Heroku,Jest
+chat_application,9,medium,19,low,medium,Node.js,React,MongoDB,AWS,Jest
+data_dashboard,10,medium,24,medium,high,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+inventory_system,18,low,4,medium,high,Django,React,PostgreSQL,Heroku,Jest
+startup_mvp,8,high,17,medium,low,Django,Angular,SQLite,Kubernetes,PyTest
+web_app,4,high,3,low,high,Django,Angular,PostgreSQL,Docker,PyTest
+startup_mvp,16,high,10,medium,low,Flask,React,PostgreSQL,AWS,Jest
+recommendation_engine,5,low,15,low,low,Flask,Svelte,MySQL,Heroku,Jest
+weather_api,11,low,13,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+content_management,18,high,8,high,low,Django,React,PostgreSQL,AWS,PyTest
+chat_application,7,medium,12,low,medium,Node.js,Angular,MongoDB,AWS,Jest
+fintech_platform,5,medium,9,low,medium,FastAPI,Svelte,MySQL,AWS,Selenium
+mobile_api,6,high,18,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+analytics_tool,5,high,11,high,low,FastAPI,Vue,PostgreSQL,Kubernetes,JUnit
+blog_platform,6,medium,21,high,high,Flask,Vue,PostgreSQL,AWS,JUnit
+microservices,3,low,1,high,low,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+marketplace_app,6,high,4,high,medium,Django,Svelte,PostgreSQL,Kubernetes,Selenium
+web_app,20,medium,7,high,low,Node.js,Angular,PostgreSQL,AWS,Jest
+enterprise_app,3,medium,18,low,medium,Flask,Vue,MySQL,Docker,Selenium
+weather_api,9,high,13,low,medium,Node.js,React,PostgreSQL,AWS,Jest
+machine_learning_api,2,medium,5,high,high,FastAPI,React,PostgreSQL,AWS,JUnit
+fintech_platform,1,low,4,high,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+weather_api,11,low,19,high,high,Django,None,PostgreSQL,Heroku,JUnit
+booking_system,9,low,9,high,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+booking_system,6,high,17,high,medium,Django,React,PostgreSQL,Kubernetes,Selenium
+api_service,6,high,3,medium,low,FastAPI,None,PostgreSQL,Docker,Selenium
+chat_application,13,low,16,low,high,Spring Boot,React,MongoDB,Heroku,JUnit
+crm_system,14,high,8,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+fintech_platform,17,high,23,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+notification_service,4,low,19,low,high,Node.js,Svelte,PostgreSQL,Heroku,Jest
+notification_service,20,low,12,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+mobile_api,8,low,6,medium,low,Flask,Vue,MySQL,Heroku,Selenium
+inventory_system,13,high,10,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+blog_platform,11,low,4,low,low,FastAPI,React,SQLite,Heroku,Selenium
+enterprise_app,8,medium,1,low,low,FastAPI,Angular,SQLite,Docker,Selenium
+blog_platform,9,high,5,high,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+microservices,12,medium,17,low,medium,FastAPI,React,MySQL,Kubernetes,JUnit
+chat_application,17,high,8,medium,medium,Node.js,Angular,Redis,AWS,Jest
+mobile_api,15,high,24,low,high,Django,Angular,PostgreSQL,AWS,PyTest
+iot_platform,17,low,13,high,low,Flask,React,PostgreSQL,Heroku,Jest
+booking_system,6,medium,1,low,medium,Spring Boot,React,PostgreSQL,Heroku,JUnit
+recommendation_engine,10,high,11,low,medium,Django,React,MongoDB,Kubernetes,JUnit
+microservices,14,medium,11,low,low,FastAPI,Angular,Redis,Kubernetes,PyTest
+chat_application,12,high,6,medium,high,Django,React,Redis,AWS,Jest
+streaming_service,19,medium,21,high,high,Spring Boot,Angular,Redis,Kubernetes,JUnit
+realtime_app,13,medium,12,high,high,Spring Boot,Angular,Redis,AWS,JUnit
+crm_system,9,high,3,high,high,Django,Angular,PostgreSQL,AWS,JUnit
+content_management,2,low,18,low,high,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+iot_platform,13,medium,2,high,low,Django,Angular,PostgreSQL,AWS,JUnit
+notification_service,7,medium,18,low,high,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+machine_learning_api,8,low,12,high,high,FastAPI,React,PostgreSQL,Heroku,Jest
+microservices,1,low,5,medium,medium,FastAPI,Svelte,SQLite,Heroku,JUnit
+task_manager,2,medium,17,medium,medium,Flask,Svelte,PostgreSQL,AWS,JUnit
+social_network,20,medium,2,low,medium,Node.js,Angular,MongoDB,AWS,Jest
+marketplace_app,7,low,17,medium,medium,FastAPI,Svelte,MySQL,Heroku,Selenium
+task_manager,14,low,4,medium,high,Django,React,PostgreSQL,Heroku,Jest
+healthcare_app,3,medium,5,low,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+content_management,6,high,21,low,high,Node.js,React,PostgreSQL,AWS,Jest
+social_network,5,low,11,low,medium,FastAPI,Svelte,SQLite,Heroku,Selenium
+blog_platform,1,high,7,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+weather_api,20,low,3,low,medium,Flask,None,SQLite,Heroku,Selenium
+machine_learning_api,12,high,2,medium,medium,FastAPI,None,PostgreSQL,AWS,JUnit
+inventory_system,1,high,7,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+mobile_api,14,low,14,medium,medium,FastAPI,Angular,MySQL,Heroku,Jest
+ecommerce,2,low,9,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+startup_mvp,16,high,11,high,low,Django,React,PostgreSQL,AWS,PyTest
+machine_learning_api,7,medium,1,high,high,FastAPI,None,PostgreSQL,Heroku,JUnit
+recommendation_engine,4,low,13,high,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+crm_system,8,medium,19,low,medium,Django,React,MongoDB,AWS,PyTest
+machine_learning_api,15,high,6,high,medium,FastAPI,None,PostgreSQL,Kubernetes,Selenium
+microservices,2,high,8,low,medium,FastAPI,Svelte,MongoDB,Kubernetes,JUnit
+video_platform,13,low,22,medium,medium,Flask,React,MySQL,Heroku,Selenium
+startup_mvp,16,low,1,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+education_portal,8,low,19,medium,low,Flask,Svelte,SQLite,Heroku,Jest
+streaming_service,13,medium,16,high,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+fintech_platform,4,high,3,low,medium,FastAPI,Angular,MongoDB,Kubernetes,Jest
+startup_mvp,7,medium,11,medium,medium,Flask,Svelte,Redis,Heroku,PyTest
+inventory_system,17,high,13,low,high,Django,React,PostgreSQL,AWS,Selenium
+startup_mvp,11,low,7,medium,medium,FastAPI,React,SQLite,Heroku,Selenium
+booking_system,9,medium,13,medium,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+mobile_api,17,high,5,high,high,Django,React,PostgreSQL,AWS,Jest
+video_platform,8,medium,21,low,medium,FastAPI,Vue,MongoDB,Docker,Selenium
+machine_learning_api,5,medium,15,medium,high,Flask,React,PostgreSQL,Heroku,Jest
+weather_api,16,medium,21,low,low,FastAPI,None,MySQL,AWS,JUnit
+weather_api,14,low,24,medium,high,Django,React,PostgreSQL,Heroku,JUnit
+blog_platform,12,high,17,high,high,Django,React,PostgreSQL,Kubernetes,PyTest
+mobile_api,1,low,18,medium,medium,Flask,Vue,SQLite,Heroku,PyTest
+marketplace_app,16,low,17,low,high,Django,Angular,PostgreSQL,Heroku,Selenium
+crm_system,3,medium,16,high,low,FastAPI,Angular,PostgreSQL,Docker,PyTest
+crm_system,14,low,6,low,low,Flask,React,MySQL,Heroku,PyTest
+marketplace_app,10,low,9,medium,low,FastAPI,Vue,MySQL,Heroku,Selenium
+machine_learning_api,20,high,23,medium,medium,Flask,React,MySQL,AWS,JUnit
+startup_mvp,8,low,2,medium,low,Flask,Vue,SQLite,Heroku,Selenium
+marketplace_app,13,low,13,medium,medium,Flask,React,SQLite,Heroku,Selenium
+analytics_tool,16,medium,10,medium,medium,Flask,Angular,MongoDB,AWS,PyTest
+marketplace_app,15,high,21,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+crm_system,6,high,16,medium,medium,Flask,Angular,PostgreSQL,Kubernetes,Jest
+data_dashboard,2,high,1,high,medium,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+chat_application,7,medium,19,low,high,Node.js,React,Redis,AWS,Jest
+fintech_platform,10,low,3,high,high,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+analytics_tool,1,medium,6,medium,high,Node.js,Svelte,PostgreSQL,Kubernetes,Jest
+task_manager,11,low,7,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+iot_platform,1,low,18,high,low,Flask,Svelte,PostgreSQL,Heroku,JUnit
+recommendation_engine,17,medium,6,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+blog_platform,16,low,16,low,medium,FastAPI,Angular,SQLite,Heroku,Jest
+ecommerce,7,low,23,high,low,Flask,Vue,PostgreSQL,Heroku,Selenium
+inventory_system,5,low,3,medium,low,FastAPI,Vue,MySQL,Heroku,Selenium
+recommendation_engine,1,medium,10,low,high,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+content_management,7,high,4,high,high,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+content_management,8,high,5,medium,low,Node.js,Vue,MySQL,Heroku,Jest
+content_management,5,medium,23,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+gaming_backend,10,high,4,medium,medium,Node.js,React,Redis,Kubernetes,Jest
+streaming_service,20,high,8,low,low,Node.js,Angular,MongoDB,AWS,Jest
+chat_application,18,medium,23,high,medium,Node.js,Angular,MongoDB,Kubernetes,Jest
+realtime_app,9,low,17,low,high,Node.js,Svelte,Redis,Heroku,Jest
+gaming_backend,4,low,14,medium,medium,Node.js,Svelte,Redis,Heroku,Jest
+mobile_api,11,medium,21,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,PyTest
+microservices,3,medium,23,low,medium,FastAPI,Svelte,PostgreSQL,AWS,Selenium
+streaming_service,7,medium,23,low,medium,Node.js,React,Redis,Docker,Jest
+iot_platform,19,medium,24,low,low,Node.js,Angular,SQLite,Kubernetes,Jest
+booking_system,10,high,2,high,low,Django,Angular,PostgreSQL,Kubernetes,JUnit
+api_service,3,low,3,high,low,FastAPI,None,PostgreSQL,Heroku,Jest
+blog_platform,15,high,13,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+web_app,3,medium,20,medium,low,FastAPI,Angular,SQLite,Heroku,Jest
+video_platform,20,medium,12,medium,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+data_dashboard,1,low,8,low,low,Flask,Svelte,MySQL,Heroku,PyTest
+recommendation_engine,5,low,15,medium,medium,FastAPI,Svelte,MySQL,Heroku,JUnit
+microservices,2,low,24,high,medium,Flask,Svelte,PostgreSQL,Heroku,JUnit
+startup_mvp,7,high,3,medium,low,Node.js,Angular,PostgreSQL,Docker,Jest
+chat_application,7,high,17,low,low,Node.js,Vue,MongoDB,Docker,Jest
+machine_learning_api,20,medium,7,medium,low,FastAPI,None,MySQL,AWS,Jest
+education_portal,20,high,12,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+api_service,1,high,24,medium,medium,FastAPI,React,Redis,Kubernetes,JUnit
+task_manager,6,high,22,high,medium,FastAPI,Vue,PostgreSQL,AWS,PyTest
+mobile_api,11,medium,2,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+api_service,15,high,9,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+weather_api,9,low,20,medium,low,Flask,None,SQLite,Heroku,PyTest
+video_platform,11,high,13,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+gaming_backend,10,low,17,medium,high,Node.js,Svelte,Redis,Heroku,Jest
+notification_service,20,medium,6,medium,low,Node.js,React,MySQL,AWS,Jest
+gaming_backend,4,medium,11,medium,high,Node.js,Angular,Redis,AWS,Jest
+healthcare_app,10,high,7,low,high,Django,Svelte,PostgreSQL,AWS,Selenium
+microservices,19,low,17,low,low,Flask,Angular,MySQL,Heroku,PyTest
+analytics_tool,15,medium,19,high,low,FastAPI,React,PostgreSQL,Kubernetes,PyTest
+data_dashboard,3,medium,3,medium,medium,FastAPI,Vue,Redis,Heroku,Selenium
+chat_application,8,low,6,low,low,Node.js,Vue,Redis,Heroku,Jest
+startup_mvp,11,high,11,high,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+video_platform,9,high,3,high,high,Django,Svelte,PostgreSQL,AWS,Selenium
+gaming_backend,10,medium,8,medium,low,Node.js,React,MongoDB,AWS,Jest
+education_portal,12,medium,22,low,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+chat_application,18,medium,23,medium,medium,Node.js,Angular,Redis,AWS,Jest
+blog_platform,4,low,11,high,high,Flask,Svelte,PostgreSQL,Heroku,PyTest
+microservices,10,medium,21,high,low,Flask,Svelte,PostgreSQL,AWS,Jest
+chat_application,5,medium,17,medium,medium,Node.js,React,MongoDB,AWS,Jest
+inventory_system,3,medium,12,low,high,Flask,Vue,PostgreSQL,Docker,PyTest
+inventory_system,7,low,13,low,medium,FastAPI,Vue,SQLite,Heroku,JUnit
+crm_system,18,high,3,medium,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+chat_application,19,low,2,high,low,Node.js,Angular,Redis,Heroku,Jest
+social_network,20,medium,21,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+analytics_tool,14,high,19,high,low,FastAPI,Angular,PostgreSQL,AWS,PyTest
+content_management,17,low,5,low,low,Flask,React,MySQL,Heroku,Selenium
+weather_api,8,high,10,medium,high,FastAPI,React,PostgreSQL,Kubernetes,PyTest
+content_management,19,medium,5,low,low,Spring Boot,React,MongoDB,Kubernetes,JUnit
+gaming_backend,13,medium,12,low,medium,Node.js,Angular,MongoDB,AWS,Jest
+inventory_system,14,low,1,low,low,Flask,React,SQLite,Heroku,JUnit
+inventory_system,17,high,19,medium,medium,Django,Angular,Redis,AWS,PyTest
+inventory_system,6,medium,8,medium,high,Django,Vue,PostgreSQL,Kubernetes,PyTest
+mobile_api,9,high,24,high,medium,Spring Boot,React,PostgreSQL,AWS,JUnit
+notification_service,3,high,20,medium,low,Node.js,Angular,PostgreSQL,Docker,Jest
+microservices,15,high,5,high,medium,Flask,Angular,PostgreSQL,AWS,Selenium
+marketplace_app,9,low,7,low,low,Flask,Vue,MySQL,Heroku,Selenium
+crm_system,6,high,6,medium,low,Flask,Svelte,MySQL,Kubernetes,Selenium
+crm_system,7,low,23,low,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+iot_platform,20,low,23,medium,low,Flask,React,SQLite,Heroku,Jest
+data_dashboard,1,low,8,high,low,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+startup_mvp,4,high,12,low,low,Node.js,Vue,SQLite,Docker,Jest
+iot_platform,18,medium,22,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+task_manager,18,low,24,low,low,FastAPI,Angular,SQLite,Heroku,Jest
+notification_service,10,high,9,high,high,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+weather_api,6,high,3,medium,medium,Flask,None,MongoDB,AWS,JUnit
+blog_platform,2,high,22,high,low,FastAPI,Svelte,PostgreSQL,AWS,Jest
+chat_application,17,high,14,medium,medium,Node.js,Angular,MongoDB,AWS,Jest
+content_management,13,low,14,medium,low,FastAPI,React,MySQL,Heroku,JUnit
+weather_api,12,low,2,medium,high,Django,React,PostgreSQL,Heroku,Selenium
+data_dashboard,17,high,9,medium,medium,Django,Angular,PostgreSQL,AWS,JUnit
+notification_service,9,medium,19,low,low,Node.js,Svelte,MySQL,AWS,Jest
+recommendation_engine,12,low,6,low,medium,Flask,React,MySQL,Heroku,Selenium
+notification_service,19,medium,5,medium,low,Node.js,Angular,Redis,AWS,Jest
+api_service,11,medium,23,high,high,Django,React,PostgreSQL,AWS,Selenium
+crm_system,6,medium,20,medium,high,FastAPI,Vue,PostgreSQL,AWS,PyTest
+healthcare_app,2,low,24,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+marketplace_app,17,low,3,medium,medium,FastAPI,Angular,MySQL,Heroku,Selenium
+streaming_service,10,high,18,medium,medium,Node.js,React,MongoDB,AWS,Jest
+ecommerce,20,high,8,high,medium,FastAPI,Angular,PostgreSQL,AWS,Selenium
+inventory_system,3,medium,15,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+booking_system,12,medium,1,low,low,Django,Angular,SQLite,Kubernetes,JUnit
+recommendation_engine,11,low,12,high,low,FastAPI,React,PostgreSQL,Heroku,JUnit
+crm_system,17,high,21,high,low,Django,React,PostgreSQL,Kubernetes,PyTest
+notification_service,11,medium,5,high,low,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+analytics_tool,4,high,10,high,low,FastAPI,Svelte,PostgreSQL,AWS,PyTest
+analytics_tool,18,medium,18,low,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+iot_platform,6,high,10,low,medium,Django,Angular,SQLite,Docker,Selenium
+mobile_api,11,high,23,low,low,Django,React,Redis,Kubernetes,Selenium
+weather_api,10,medium,16,low,low,Django,None,MongoDB,AWS,Jest
+enterprise_app,6,low,4,high,low,FastAPI,Svelte,PostgreSQL,Heroku,JUnit
+realtime_app,9,high,7,medium,high,Node.js,Vue,MongoDB,Kubernetes,Jest
+chat_application,5,medium,5,low,high,Node.js,Vue,MongoDB,Docker,Jest
+startup_mvp,5,low,8,low,low,Flask,Vue,MySQL,Heroku,JUnit
+inventory_system,17,low,17,low,low,FastAPI,Angular,SQLite,Heroku,Jest
+blog_platform,10,low,6,medium,high,Flask,Svelte,PostgreSQL,Heroku,JUnit
+healthcare_app,7,high,1,low,high,Django,React,PostgreSQL,AWS,Selenium
+ecommerce,20,high,20,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+machine_learning_api,11,medium,24,medium,high,Django,None,PostgreSQL,AWS,PyTest
+task_manager,14,high,6,low,low,Spring Boot,Angular,Redis,AWS,JUnit
+mobile_api,7,high,21,medium,low,Flask,Vue,PostgreSQL,Docker,Selenium
+marketplace_app,12,low,24,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+video_platform,13,medium,4,low,low,Flask,React,Redis,Kubernetes,Selenium
+microservices,8,low,12,medium,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+realtime_app,15,high,15,high,low,Node.js,React,MongoDB,Kubernetes,Jest
+enterprise_app,8,medium,19,low,medium,Node.js,React,MySQL,AWS,Jest
+microservices,15,low,24,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+realtime_app,10,high,24,low,medium,Node.js,React,MongoDB,AWS,Jest
+weather_api,12,medium,23,high,low,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+iot_platform,8,high,5,high,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+task_manager,8,low,14,medium,medium,FastAPI,Vue,MySQL,Heroku,Jest
+crm_system,4,medium,23,high,low,Django,Svelte,PostgreSQL,Kubernetes,JUnit
+analytics_tool,12,low,17,medium,low,FastAPI,React,MySQL,Heroku,PyTest
+weather_api,14,high,12,high,low,Django,React,PostgreSQL,Kubernetes,Jest
+fintech_platform,11,medium,18,medium,high,Django,React,PostgreSQL,Kubernetes,Jest
+marketplace_app,20,high,6,low,medium,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+inventory_system,10,medium,15,low,low,Spring Boot,Svelte,SQLite,AWS,JUnit
+social_network,17,high,22,low,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+data_dashboard,14,low,10,high,medium,Flask,React,PostgreSQL,Heroku,Selenium
+startup_mvp,9,medium,1,high,high,Flask,Angular,PostgreSQL,Kubernetes,Jest
+enterprise_app,13,medium,6,medium,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+notification_service,3,low,13,low,high,Node.js,Vue,PostgreSQL,Heroku,Jest
+machine_learning_api,14,low,5,high,low,Flask,None,PostgreSQL,Heroku,PyTest
+gaming_backend,6,high,12,medium,high,Node.js,React,MongoDB,Docker,Jest
+data_dashboard,17,low,6,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+weather_api,10,high,18,medium,medium,FastAPI,React,MySQL,Kubernetes,Selenium
+social_network,9,medium,19,high,medium,Flask,Vue,PostgreSQL,AWS,Selenium
+crm_system,18,low,2,high,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+web_app,8,high,3,low,medium,Django,Angular,Redis,Kubernetes,JUnit
+chat_application,15,high,20,high,low,Node.js,Angular,MongoDB,AWS,Jest
+notification_service,13,high,20,medium,low,Node.js,React,MongoDB,AWS,Jest
+recommendation_engine,2,high,8,medium,medium,Node.js,Angular,Redis,Docker,Jest
+streaming_service,20,high,12,high,high,Django,React,MongoDB,AWS,JUnit
+education_portal,13,low,15,low,low,FastAPI,React,SQLite,Heroku,Jest
+marketplace_app,11,low,1,medium,high,Django,React,PostgreSQL,Heroku,Selenium
+inventory_system,11,medium,20,high,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+gaming_backend,5,low,18,medium,high,Node.js,Vue,Redis,Heroku,Jest
+video_platform,20,low,24,high,high,Django,Angular,PostgreSQL,Heroku,Selenium
+task_manager,2,low,17,medium,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+web_app,2,medium,24,medium,low,FastAPI,Vue,MySQL,Heroku,Jest
+crm_system,5,medium,23,high,high,FastAPI,Svelte,PostgreSQL,AWS,Jest
+notification_service,10,low,24,medium,high,Node.js,Svelte,PostgreSQL,Heroku,Jest
+data_dashboard,5,low,10,low,high,Flask,Vue,PostgreSQL,Heroku,Jest
+healthcare_app,11,high,10,medium,high,Django,React,PostgreSQL,AWS,Selenium
+api_service,20,high,1,medium,low,FastAPI,React,Redis,AWS,Jest
+marketplace_app,17,low,23,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+ecommerce,6,low,2,low,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+startup_mvp,19,medium,8,medium,low,Django,Angular,SQLite,Kubernetes,JUnit
+content_management,6,high,1,low,high,Node.js,Angular,PostgreSQL,Heroku,Jest
+recommendation_engine,1,low,1,medium,low,FastAPI,Svelte,SQLite,Heroku,PyTest
+analytics_tool,5,medium,10,high,low,Django,Angular,PostgreSQL,Heroku,JUnit
+marketplace_app,10,medium,22,low,high,Flask,React,PostgreSQL,Kubernetes,Selenium
+machine_learning_api,5,high,9,medium,medium,Flask,None,Redis,Kubernetes,Selenium
+analytics_tool,19,medium,18,medium,high,Django,Angular,PostgreSQL,Kubernetes,PyTest
+recommendation_engine,15,medium,16,high,high,Django,React,PostgreSQL,AWS,JUnit
+fintech_platform,18,high,9,low,medium,Node.js,React,Redis,AWS,Jest
+video_platform,19,high,12,medium,medium,Spring Boot,Angular,SQLite,Kubernetes,JUnit
+realtime_app,16,high,12,low,high,Django,Angular,Redis,Kubernetes,Jest
+web_app,18,high,3,low,low,Django,React,PostgreSQL,Kubernetes,PyTest
+mobile_api,11,high,5,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+analytics_tool,6,medium,19,high,low,Spring Boot,Svelte,PostgreSQL,Heroku,JUnit
+iot_platform,18,high,6,high,medium,FastAPI,Angular,PostgreSQL,AWS,Selenium
+microservices,1,medium,10,low,medium,FastAPI,Svelte,Redis,Kubernetes,JUnit
+education_portal,17,high,13,low,low,Spring Boot,React,MongoDB,Kubernetes,JUnit
+weather_api,19,high,24,medium,medium,FastAPI,None,PostgreSQL,AWS,Selenium
+gaming_backend,6,medium,6,medium,low,Node.js,Angular,MongoDB,Docker,Jest
+chat_application,5,low,19,medium,medium,Node.js,Vue,MongoDB,Heroku,Jest
+inventory_system,5,medium,10,high,low,Flask,Angular,PostgreSQL,Kubernetes,JUnit
+data_dashboard,6,high,21,medium,high,Node.js,Svelte,PostgreSQL,AWS,Jest
+fintech_platform,4,low,24,high,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+streaming_service,10,high,12,high,medium,Node.js,Vue,Redis,AWS,Jest
+startup_mvp,2,medium,21,high,medium,Django,Vue,PostgreSQL,Docker,JUnit
+data_dashboard,10,low,20,medium,medium,Flask,Vue,SQLite,Heroku,Jest
+iot_platform,20,medium,20,low,medium,FastAPI,Angular,Redis,Kubernetes,Jest
+crm_system,20,high,14,low,medium,Node.js,Angular,PostgreSQL,AWS,Jest
+startup_mvp,8,medium,14,low,low,Flask,React,SQLite,Kubernetes,Selenium
+analytics_tool,9,medium,13,high,high,Django,Svelte,PostgreSQL,AWS,Selenium
+healthcare_app,2,medium,5,medium,medium,FastAPI,Svelte,Redis,Heroku,Selenium
+startup_mvp,20,low,22,medium,medium,FastAPI,Angular,SQLite,Heroku,Selenium
+web_app,7,high,12,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+task_manager,13,low,10,high,medium,Flask,Angular,PostgreSQL,Heroku,Selenium
+fintech_platform,9,low,12,medium,medium,Flask,Svelte,SQLite,Heroku,PyTest
+startup_mvp,20,low,10,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+weather_api,9,low,1,low,low,Flask,None,SQLite,Heroku,JUnit
+data_dashboard,14,medium,11,low,medium,Flask,Angular,Redis,Kubernetes,Selenium
+web_app,20,medium,10,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+microservices,1,high,20,medium,low,Flask,Angular,MongoDB,Heroku,JUnit
+data_dashboard,4,medium,12,medium,medium,Flask,React,Redis,AWS,Jest
+gaming_backend,12,high,21,medium,high,Spring Boot,React,Redis,AWS,JUnit
+education_portal,9,low,1,high,medium,Flask,Vue,PostgreSQL,Heroku,Jest
+web_app,12,high,13,medium,low,Flask,React,PostgreSQL,AWS,Selenium
+weather_api,16,medium,18,medium,medium,Node.js,React,MongoDB,Kubernetes,Jest
+web_app,8,high,9,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+blog_platform,7,high,10,medium,low,Node.js,Angular,PostgreSQL,AWS,Jest
+recommendation_engine,14,medium,8,high,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+realtime_app,15,high,15,high,low,Node.js,React,MongoDB,Kubernetes,Jest
+healthcare_app,6,high,16,high,medium,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+ecommerce,13,medium,13,high,low,Django,React,PostgreSQL,AWS,Selenium
+healthcare_app,13,low,16,medium,low,FastAPI,Angular,MySQL,Heroku,Selenium
+blog_platform,16,high,5,medium,low,FastAPI,React,SQLite,AWS,PyTest
+gaming_backend,5,high,19,high,medium,Node.js,Vue,MongoDB,AWS,Jest
+crm_system,16,low,18,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+booking_system,13,medium,14,medium,high,Django,Angular,PostgreSQL,AWS,PyTest
+startup_mvp,6,low,23,high,high,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+web_app,20,low,21,low,high,Django,Angular,PostgreSQL,Heroku,JUnit
+web_app,5,low,20,medium,high,Flask,Vue,PostgreSQL,Heroku,JUnit
+healthcare_app,9,high,23,high,low,FastAPI,Vue,PostgreSQL,Kubernetes,Selenium
+fintech_platform,7,medium,1,medium,medium,FastAPI,React,MongoDB,Heroku,Jest
+gaming_backend,14,medium,21,high,low,Node.js,React,MongoDB,Kubernetes,Jest
+booking_system,11,high,10,low,high,Django,React,PostgreSQL,AWS,Selenium
+marketplace_app,9,low,24,low,medium,FastAPI,Svelte,SQLite,Heroku,Selenium
+analytics_tool,11,low,15,low,low,FastAPI,React,MySQL,Heroku,JUnit
+enterprise_app,17,medium,7,medium,high,Django,Angular,PostgreSQL,AWS,JUnit
+inventory_system,9,high,6,medium,medium,Node.js,Vue,PostgreSQL,Kubernetes,Jest
+machine_learning_api,7,medium,19,high,high,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,9,medium,19,medium,medium,Spring Boot,Svelte,MySQL,Kubernetes,JUnit
+microservices,20,high,11,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,17,high,21,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+mobile_api,19,high,8,medium,medium,Django,React,SQLite,Kubernetes,PyTest
+chat_application,4,medium,24,medium,medium,Node.js,Svelte,Redis,Docker,Jest
+iot_platform,2,low,22,medium,medium,Flask,Svelte,MySQL,Heroku,JUnit
+weather_api,10,high,20,medium,high,Node.js,React,PostgreSQL,AWS,Jest
+booking_system,9,medium,10,medium,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+ecommerce,15,low,13,medium,medium,FastAPI,Angular,SQLite,Heroku,Selenium
+realtime_app,4,high,21,low,high,Node.js,Vue,Redis,Kubernetes,Jest
+enterprise_app,16,medium,18,medium,low,Flask,Angular,Redis,AWS,JUnit
+marketplace_app,18,low,1,low,high,Django,React,PostgreSQL,Heroku,Selenium
+analytics_tool,8,medium,21,low,low,Spring Boot,Vue,PostgreSQL,Docker,JUnit
+ecommerce,4,high,14,low,medium,Spring Boot,Vue,SQLite,Docker,JUnit
+task_manager,17,medium,4,medium,low,Django,Angular,SQLite,Kubernetes,JUnit
+marketplace_app,16,high,19,medium,high,Django,React,PostgreSQL,AWS,Selenium
+enterprise_app,3,medium,10,low,medium,FastAPI,Svelte,MongoDB,Heroku,PyTest
+iot_platform,7,medium,20,high,low,Spring Boot,Angular,PostgreSQL,Docker,JUnit
+streaming_service,18,high,8,high,low,Node.js,React,Redis,AWS,Jest
+notification_service,7,high,3,low,low,Node.js,Vue,PostgreSQL,AWS,Jest
+inventory_system,19,low,20,high,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+analytics_tool,19,medium,16,high,low,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+api_service,5,high,17,low,low,Flask,React,PostgreSQL,Kubernetes,Selenium
+content_management,13,medium,13,high,low,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+startup_mvp,15,medium,15,medium,low,Django,Angular,MongoDB,AWS,JUnit
+booking_system,12,high,4,high,medium,Django,React,PostgreSQL,AWS,Selenium
+video_platform,11,high,7,low,medium,Flask,Angular,MongoDB,AWS,Selenium
+marketplace_app,12,high,18,high,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+mobile_api,11,low,5,medium,medium,FastAPI,Angular,MySQL,Heroku,JUnit
+marketplace_app,20,high,19,medium,low,FastAPI,React,SQLite,Kubernetes,Selenium
+enterprise_app,9,high,4,high,high,FastAPI,Vue,PostgreSQL,Kubernetes,PyTest
+inventory_system,2,high,9,medium,medium,Node.js,Svelte,PostgreSQL,AWS,Jest
+gaming_backend,13,high,8,medium,high,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+booking_system,6,high,13,low,low,FastAPI,Angular,MongoDB,Docker,PyTest
+ecommerce,20,low,22,high,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+video_platform,6,low,5,low,medium,Flask,Svelte,MySQL,Heroku,Selenium
+ecommerce,14,high,7,low,low,Flask,Angular,MySQL,AWS,Selenium
+analytics_tool,5,low,5,medium,low,FastAPI,Svelte,SQLite,Heroku,Selenium
+social_network,17,low,3,low,medium,FastAPI,React,MySQL,Heroku,Selenium
+blog_platform,19,low,6,medium,low,Flask,React,MySQL,Heroku,Jest
+task_manager,3,low,11,medium,medium,FastAPI,Svelte,MySQL,Heroku,Jest
+realtime_app,19,high,4,medium,low,Node.js,Angular,Redis,AWS,Jest
+enterprise_app,2,medium,18,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+api_service,2,low,5,medium,low,FastAPI,None,MySQL,Heroku,Jest
+streaming_service,11,low,4,medium,low,Node.js,React,Redis,Heroku,Jest
+task_manager,16,high,4,high,low,Django,Angular,PostgreSQL,AWS,Selenium
+data_dashboard,13,high,9,medium,medium,Django,React,MySQL,AWS,Jest
+microservices,5,medium,5,high,medium,FastAPI,Angular,PostgreSQL,Heroku,Jest
+startup_mvp,8,medium,22,low,low,Node.js,Angular,SQLite,AWS,Jest
+video_platform,19,high,9,medium,medium,FastAPI,Angular,SQLite,AWS,Selenium
+education_portal,5,medium,4,medium,high,FastAPI,Svelte,PostgreSQL,AWS,PyTest
+fintech_platform,2,medium,5,low,low,FastAPI,React,Redis,Kubernetes,Selenium
+gaming_backend,4,high,17,low,high,Node.js,React,MongoDB,Kubernetes,Jest
+task_manager,3,low,2,medium,medium,Flask,Vue,MySQL,Heroku,JUnit
+education_portal,15,medium,8,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+fintech_platform,2,high,14,low,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+booking_system,8,low,24,high,low,Flask,Vue,PostgreSQL,Heroku,Jest
+recommendation_engine,7,low,5,medium,medium,FastAPI,Vue,MySQL,Heroku,Jest
+healthcare_app,1,high,3,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+microservices,4,high,3,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,Selenium
+fintech_platform,16,low,20,low,medium,Flask,React,MySQL,Heroku,Selenium
+gaming_backend,17,low,20,low,high,Django,Angular,MongoDB,Heroku,JUnit
+video_platform,3,medium,10,high,medium,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+chat_application,20,low,11,medium,high,Django,React,MongoDB,Heroku,Jest
+video_platform,8,medium,9,low,low,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+streaming_service,3,low,17,high,low,Node.js,Vue,Redis,Heroku,Jest
+realtime_app,10,low,16,low,medium,Node.js,Vue,Redis,Heroku,Jest
+web_app,11,medium,5,medium,low,Flask,Angular,Redis,AWS,JUnit
+realtime_app,10,low,9,medium,high,Node.js,Svelte,MongoDB,Heroku,Jest
+streaming_service,15,low,7,medium,medium,Node.js,React,MongoDB,Heroku,Jest
+web_app,18,low,14,medium,low,Flask,React,MySQL,Heroku,PyTest
+social_network,14,high,5,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+iot_platform,7,medium,24,medium,high,Django,Angular,PostgreSQL,Docker,PyTest
+microservices,3,medium,4,low,medium,Flask,Angular,Redis,AWS,JUnit
+task_manager,1,low,8,medium,medium,Flask,Vue,MySQL,Heroku,JUnit
+recommendation_engine,18,low,23,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+iot_platform,8,low,18,high,low,Flask,Vue,PostgreSQL,Heroku,Jest
+task_manager,10,high,16,low,low,Node.js,React,PostgreSQL,AWS,Jest
+video_platform,10,medium,8,medium,medium,FastAPI,React,SQLite,AWS,Selenium
+education_portal,6,high,15,high,high,FastAPI,React,PostgreSQL,Kubernetes,PyTest
+realtime_app,12,high,4,high,medium,Node.js,React,MongoDB,AWS,Jest
+iot_platform,13,medium,11,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+microservices,9,low,7,medium,low,FastAPI,Vue,MySQL,Heroku,Selenium
+mobile_api,17,medium,13,low,high,Django,Angular,PostgreSQL,AWS,Selenium
+streaming_service,11,medium,16,medium,high,Django,Angular,Redis,AWS,Selenium
+healthcare_app,13,high,23,low,low,Spring Boot,React,MySQL,AWS,JUnit
+realtime_app,11,medium,3,high,low,Node.js,React,MongoDB,Kubernetes,Jest
+analytics_tool,8,medium,6,medium,low,FastAPI,Vue,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,8,low,1,medium,low,Flask,None,MySQL,Heroku,JUnit
+machine_learning_api,20,medium,2,medium,medium,Flask,None,Redis,AWS,PyTest
+data_dashboard,11,medium,15,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+chat_application,14,medium,7,low,high,Spring Boot,Angular,MongoDB,AWS,JUnit
+mobile_api,8,medium,5,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+notification_service,8,high,11,high,low,Node.js,Vue,PostgreSQL,AWS,Jest
+api_service,11,medium,8,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+video_platform,8,high,6,low,high,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+api_service,13,high,9,low,medium,Flask,React,MongoDB,Kubernetes,PyTest
+realtime_app,11,medium,18,high,high,Spring Boot,Angular,Redis,Kubernetes,JUnit
+fintech_platform,1,medium,8,medium,medium,Flask,Svelte,SQLite,Docker,JUnit
+streaming_service,16,medium,3,medium,medium,Node.js,Angular,Redis,AWS,Jest
+iot_platform,19,low,2,medium,high,Django,React,PostgreSQL,Heroku,JUnit
+chat_application,16,medium,1,medium,low,Node.js,Angular,Redis,AWS,Jest
+content_management,9,high,23,medium,high,Flask,Vue,PostgreSQL,AWS,Selenium
+microservices,8,low,4,low,medium,Flask,Svelte,SQLite,Heroku,Jest
+data_dashboard,18,high,18,high,medium,Django,React,PostgreSQL,AWS,PyTest
+task_manager,14,high,20,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+api_service,18,medium,2,medium,low,Flask,React,Redis,AWS,Selenium
+content_management,12,high,11,high,medium,FastAPI,React,PostgreSQL,AWS,PyTest
+inventory_system,9,high,6,medium,high,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+api_service,12,medium,15,low,low,FastAPI,React,MongoDB,Kubernetes,PyTest
+blog_platform,16,medium,20,low,low,Django,React,PostgreSQL,AWS,Jest
+chat_application,3,low,6,high,medium,Node.js,Vue,MongoDB,Heroku,Jest
+machine_learning_api,16,high,7,high,low,FastAPI,None,PostgreSQL,Kubernetes,Selenium
+gaming_backend,10,high,11,high,high,Node.js,React,MongoDB,AWS,Jest
+analytics_tool,14,high,6,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+ecommerce,9,medium,5,low,medium,Django,Svelte,PostgreSQL,Kubernetes,Selenium
+healthcare_app,6,low,8,medium,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+recommendation_engine,15,low,13,high,high,Django,React,PostgreSQL,Heroku,PyTest
+ecommerce,9,medium,12,medium,high,Django,Svelte,PostgreSQL,AWS,Selenium
+mobile_api,13,low,9,medium,medium,Flask,Angular,SQLite,Heroku,JUnit
+inventory_system,19,medium,12,medium,low,Flask,React,MongoDB,AWS,PyTest
+task_manager,6,medium,17,low,low,Django,Svelte,MySQL,Kubernetes,PyTest
+web_app,20,low,4,low,low,Flask,Angular,MySQL,Heroku,PyTest
+data_dashboard,16,high,22,medium,medium,FastAPI,React,Redis,AWS,Selenium
+web_app,11,medium,12,low,medium,Flask,Angular,PostgreSQL,Kubernetes,PyTest
+marketplace_app,19,medium,11,low,low,Node.js,React,MySQL,AWS,Jest
+startup_mvp,1,low,5,high,low,FastAPI,Vue,PostgreSQL,Heroku,Jest
+weather_api,11,medium,12,medium,high,Django,React,PostgreSQL,Kubernetes,Jest
+gaming_backend,16,low,5,high,low,Node.js,Angular,MongoDB,Heroku,Jest
+machine_learning_api,12,medium,15,medium,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+iot_platform,3,low,20,low,medium,Flask,Svelte,MySQL,Heroku,PyTest
+web_app,11,medium,24,low,low,FastAPI,React,Redis,Kubernetes,PyTest
+content_management,20,medium,6,medium,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+chat_application,13,low,8,low,high,Django,React,Redis,Heroku,Jest
+education_portal,5,medium,11,high,low,Django,React,PostgreSQL,Kubernetes,PyTest
+education_portal,18,high,2,low,low,Node.js,React,SQLite,Kubernetes,Jest
+analytics_tool,13,medium,3,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,15,high,4,medium,low,Node.js,React,Redis,Kubernetes,Jest
+api_service,17,medium,1,low,high,Django,React,PostgreSQL,Kubernetes,Selenium
+content_management,10,medium,14,high,low,Flask,Svelte,PostgreSQL,Kubernetes,Selenium
+marketplace_app,8,high,11,low,low,Flask,Svelte,PostgreSQL,AWS,Selenium
+notification_service,20,medium,24,high,medium,Node.js,React,PostgreSQL,AWS,Jest
+inventory_system,19,high,16,low,high,Django,React,PostgreSQL,Kubernetes,Selenium
+fintech_platform,1,low,19,high,medium,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+fintech_platform,5,low,18,high,medium,Flask,Vue,PostgreSQL,Heroku,JUnit
+blog_platform,6,high,22,low,high,Spring Boot,Svelte,PostgreSQL,Docker,JUnit
+blog_platform,20,high,3,medium,high,Django,Angular,PostgreSQL,AWS,JUnit
+chat_application,9,high,20,medium,low,Node.js,Angular,Redis,Kubernetes,Jest
+booking_system,13,medium,18,low,low,Spring Boot,Angular,MySQL,AWS,JUnit
+fintech_platform,14,medium,11,high,medium,Node.js,React,PostgreSQL,Kubernetes,Jest
+crm_system,4,low,2,low,medium,FastAPI,Svelte,MySQL,Heroku,Selenium
+weather_api,11,low,24,high,low,FastAPI,None,PostgreSQL,Heroku,PyTest
+gaming_backend,16,high,14,medium,low,Node.js,React,MongoDB,AWS,Jest
+web_app,3,medium,20,high,low,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+crm_system,9,high,10,medium,medium,FastAPI,Angular,SQLite,AWS,Jest
+marketplace_app,16,high,18,medium,low,FastAPI,Angular,MySQL,Kubernetes,Selenium
+inventory_system,3,medium,7,medium,high,Django,Svelte,PostgreSQL,Kubernetes,Jest
+data_dashboard,10,high,1,medium,low,Spring Boot,Vue,SQLite,AWS,JUnit
+education_portal,20,low,11,medium,medium,FastAPI,React,MySQL,Heroku,PyTest
+startup_mvp,5,medium,11,medium,high,Spring Boot,Svelte,PostgreSQL,Kubernetes,JUnit
+microservices,20,high,5,high,medium,Flask,React,PostgreSQL,AWS,JUnit
+ecommerce,11,high,10,low,high,Django,React,PostgreSQL,Kubernetes,Selenium
+inventory_system,7,low,19,low,low,Flask,Svelte,MySQL,Heroku,PyTest
+machine_learning_api,4,medium,22,high,low,FastAPI,None,PostgreSQL,Heroku,PyTest
+gaming_backend,4,high,10,high,medium,Node.js,Svelte,MongoDB,AWS,Jest
+streaming_service,16,low,23,medium,high,Django,Angular,MongoDB,Heroku,Selenium
+enterprise_app,11,low,6,high,medium,FastAPI,React,PostgreSQL,Heroku,Jest
+task_manager,16,high,4,medium,high,Django,React,PostgreSQL,AWS,JUnit
+iot_platform,1,high,18,high,high,Django,React,PostgreSQL,Kubernetes,PyTest
+microservices,7,high,12,medium,low,Flask,React,SQLite,Docker,JUnit
+task_manager,8,low,12,medium,medium,FastAPI,Svelte,SQLite,Heroku,JUnit
+analytics_tool,4,medium,14,low,high,Django,React,PostgreSQL,Docker,JUnit
+data_dashboard,4,low,7,high,low,Flask,Vue,PostgreSQL,Heroku,Jest
+analytics_tool,13,medium,24,low,high,Django,Angular,PostgreSQL,AWS,JUnit
+notification_service,7,low,5,low,high,Node.js,Svelte,PostgreSQL,Heroku,Jest
+crm_system,20,medium,17,medium,low,Spring Boot,React,MongoDB,AWS,JUnit
+task_manager,19,medium,22,high,medium,Node.js,Angular,PostgreSQL,AWS,Jest
+data_dashboard,9,low,18,high,low,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+web_app,20,medium,2,medium,low,Node.js,Angular,Redis,AWS,Jest
+booking_system,16,medium,19,medium,low,Spring Boot,React,Redis,Kubernetes,JUnit
+social_network,18,low,22,high,high,Django,React,PostgreSQL,Heroku,Selenium
+weather_api,1,high,19,low,low,Spring Boot,None,Redis,Kubernetes,JUnit
+gaming_backend,7,medium,22,high,medium,Node.js,React,MongoDB,Heroku,Jest
+notification_service,13,medium,22,low,low,Node.js,React,PostgreSQL,AWS,Jest
+task_manager,16,high,2,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,Jest
+task_manager,14,high,24,low,low,Flask,Angular,MySQL,AWS,PyTest
+enterprise_app,3,medium,12,medium,high,Flask,Svelte,PostgreSQL,Kubernetes,Jest
+microservices,11,low,3,low,low,FastAPI,React,MySQL,Heroku,PyTest
+notification_service,15,high,2,low,low,Node.js,React,MySQL,AWS,Jest
+microservices,9,low,13,high,medium,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+social_network,10,high,12,low,medium,Django,Svelte,MongoDB,AWS,Selenium
+startup_mvp,1,low,4,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,Jest
+analytics_tool,8,medium,11,medium,medium,Node.js,React,MySQL,Kubernetes,Jest
+inventory_system,15,high,9,medium,medium,Django,Angular,Redis,AWS,PyTest
+realtime_app,15,high,16,low,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+task_manager,19,low,10,low,medium,Flask,Angular,SQLite,Heroku,JUnit
+video_platform,12,low,10,low,medium,FastAPI,Angular,SQLite,Heroku,Selenium
+web_app,11,high,17,medium,low,Node.js,Angular,MongoDB,AWS,Jest
+notification_service,12,low,8,high,medium,Node.js,React,PostgreSQL,Heroku,Jest
+task_manager,7,low,18,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+notification_service,5,medium,8,low,low,Node.js,Vue,MongoDB,Heroku,Jest
+education_portal,8,medium,7,high,low,Flask,Svelte,PostgreSQL,Heroku,Jest
+notification_service,3,high,24,high,medium,Node.js,React,PostgreSQL,AWS,Jest
+web_app,20,medium,23,high,high,Django,Angular,PostgreSQL,AWS,Jest
+data_dashboard,20,low,14,medium,medium,FastAPI,Angular,SQLite,Heroku,PyTest
+api_service,2,high,21,high,medium,FastAPI,None,PostgreSQL,AWS,Jest
+enterprise_app,11,high,24,low,low,Django,React,MySQL,AWS,Selenium
+content_management,20,low,16,medium,low,Flask,React,SQLite,Heroku,JUnit
+booking_system,16,low,9,high,medium,Flask,Angular,PostgreSQL,Heroku,JUnit
+startup_mvp,17,high,11,low,medium,Flask,Angular,PostgreSQL,Kubernetes,Jest
+marketplace_app,9,high,3,low,low,Node.js,Angular,SQLite,AWS,Jest
+startup_mvp,7,low,18,medium,medium,Flask,Vue,MySQL,Heroku,PyTest
+enterprise_app,20,high,18,medium,medium,Flask,Angular,MongoDB,AWS,Selenium
+data_dashboard,2,low,18,high,low,Flask,Svelte,PostgreSQL,Heroku,Selenium
+inventory_system,20,high,1,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+realtime_app,15,low,5,low,medium,Node.js,Angular,MongoDB,Heroku,Jest
+data_dashboard,5,medium,24,low,high,Spring Boot,Vue,PostgreSQL,Heroku,JUnit
+iot_platform,12,medium,16,medium,high,Django,Angular,PostgreSQL,Kubernetes,Selenium
+chat_application,8,medium,5,medium,low,Node.js,React,Redis,AWS,Jest
+machine_learning_api,8,medium,2,medium,low,FastAPI,None,PostgreSQL,AWS,Selenium
+education_portal,11,high,20,high,low,Django,React,PostgreSQL,Kubernetes,JUnit
+realtime_app,20,low,10,low,low,Node.js,React,MongoDB,Heroku,Jest
+booking_system,3,high,19,high,low,Django,Svelte,PostgreSQL,Kubernetes,Jest
+realtime_app,3,high,21,low,low,Node.js,Svelte,MongoDB,Heroku,Jest
+mobile_api,6,high,23,high,medium,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+gaming_backend,5,high,7,high,high,Node.js,Svelte,MongoDB,AWS,Jest
+notification_service,6,medium,18,medium,low,Node.js,Svelte,MongoDB,Kubernetes,Jest
+ecommerce,8,low,19,low,low,Flask,Svelte,SQLite,Heroku,Selenium
+data_dashboard,2,low,10,medium,low,Flask,Svelte,SQLite,Heroku,JUnit
+analytics_tool,15,low,9,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+api_service,12,medium,24,medium,high,Django,None,PostgreSQL,Kubernetes,PyTest
+notification_service,3,medium,7,low,medium,Node.js,React,MongoDB,Kubernetes,Jest
+iot_platform,7,low,9,medium,medium,Flask,Vue,MySQL,Heroku,Jest
+social_network,18,medium,6,high,medium,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+realtime_app,9,high,3,low,high,Node.js,Vue,MongoDB,AWS,Jest
+streaming_service,11,high,20,medium,medium,Node.js,Angular,Redis,AWS,Jest
+iot_platform,19,medium,6,medium,medium,Django,Angular,PostgreSQL,Kubernetes,Jest
+gaming_backend,2,low,21,low,low,Node.js,Vue,MongoDB,Heroku,Jest
+streaming_service,2,low,20,low,medium,Node.js,Svelte,Redis,Heroku,Jest
+weather_api,6,high,11,low,high,Node.js,React,PostgreSQL,Docker,Jest
+realtime_app,14,medium,14,low,high,Django,Angular,Redis,AWS,Jest
+analytics_tool,2,low,22,medium,medium,Flask,Vue,SQLite,Heroku,Selenium
+video_platform,5,high,14,low,medium,Node.js,Svelte,SQLite,Kubernetes,Jest
+marketplace_app,13,medium,23,low,low,Node.js,React,Redis,AWS,Jest
+api_service,1,high,16,low,low,FastAPI,React,SQLite,Heroku,PyTest
+microservices,10,low,11,medium,high,Flask,Vue,PostgreSQL,Heroku,Jest
+data_dashboard,18,low,16,medium,low,Flask,Angular,MySQL,Heroku,JUnit
+fintech_platform,15,high,24,high,low,Django,React,PostgreSQL,Kubernetes,PyTest
+realtime_app,8,high,12,high,high,Node.js,Svelte,MongoDB,AWS,Jest
+machine_learning_api,9,low,4,medium,high,FastAPI,None,PostgreSQL,Heroku,JUnit
+booking_system,8,low,17,medium,high,Flask,Vue,PostgreSQL,Heroku,Jest
+startup_mvp,16,high,14,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+task_manager,20,medium,13,medium,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+machine_learning_api,14,medium,11,low,high,Django,React,PostgreSQL,AWS,Jest
+realtime_app,14,high,16,high,low,Node.js,Angular,MongoDB,AWS,Jest
+recommendation_engine,2,medium,15,low,high,Node.js,Angular,PostgreSQL,AWS,Jest
+streaming_service,4,low,8,high,high,Node.js,Svelte,MongoDB,Heroku,Jest
+ecommerce,19,medium,2,medium,low,Django,React,PostgreSQL,Kubernetes,Selenium
+ecommerce,1,medium,17,medium,low,Flask,Angular,MySQL,Heroku,Selenium
+api_service,14,medium,15,medium,high,Django,React,PostgreSQL,AWS,Jest
+education_portal,4,high,20,low,low,FastAPI,Vue,MySQL,Heroku,JUnit
+video_platform,14,low,3,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+inventory_system,19,high,20,medium,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+fintech_platform,11,medium,20,low,low,FastAPI,React,SQLite,AWS,PyTest
+machine_learning_api,7,medium,19,high,low,FastAPI,React,PostgreSQL,Docker,PyTest
+gaming_backend,5,medium,5,low,high,Node.js,React,MongoDB,Heroku,Jest
+inventory_system,15,high,4,medium,low,Django,React,MySQL,AWS,JUnit
+video_platform,18,low,24,medium,low,FastAPI,Angular,MySQL,Heroku,Selenium
+crm_system,16,medium,3,medium,medium,FastAPI,Angular,SQLite,Kubernetes,PyTest
+social_network,9,low,18,medium,medium,Flask,Vue,MySQL,Heroku,Selenium
+realtime_app,6,low,16,low,medium,Node.js,Svelte,Redis,Heroku,Jest
+iot_platform,15,low,3,medium,low,FastAPI,Angular,SQLite,Heroku,Jest
+data_dashboard,17,medium,23,low,high,Django,Angular,PostgreSQL,AWS,PyTest
+booking_system,5,medium,19,low,low,Flask,Vue,PostgreSQL,AWS,Jest
+content_management,3,low,12,high,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+enterprise_app,16,low,3,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+ecommerce,1,high,4,high,low,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+chat_application,9,low,19,low,high,Node.js,Vue,MongoDB,Heroku,Jest
+task_manager,8,high,16,low,low,Django,Vue,MongoDB,Kubernetes,PyTest
+analytics_tool,15,high,17,medium,medium,Spring Boot,Angular,SQLite,Kubernetes,JUnit
+booking_system,5,medium,19,high,medium,Flask,Angular,PostgreSQL,Docker,Selenium
+education_portal,5,low,24,low,high,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+booking_system,8,high,22,high,high,FastAPI,React,PostgreSQL,Kubernetes,JUnit
+ecommerce,6,high,16,medium,low,Spring Boot,React,MySQL,Heroku,JUnit
+inventory_system,15,low,16,low,medium,FastAPI,Angular,SQLite,Heroku,Jest
+machine_learning_api,4,high,1,medium,low,FastAPI,React,MongoDB,AWS,JUnit
+gaming_backend,15,medium,1,medium,low,Node.js,React,MongoDB,AWS,Jest
+task_manager,10,high,20,high,high,Spring Boot,Vue,PostgreSQL,AWS,JUnit
+marketplace_app,20,medium,6,high,high,Django,React,PostgreSQL,AWS,Selenium
+streaming_service,2,low,2,high,low,Node.js,Vue,Redis,Heroku,Jest
+crm_system,4,low,3,low,low,Flask,Svelte,MySQL,Heroku,Jest
+content_management,19,medium,14,low,low,Node.js,Angular,MySQL,Kubernetes,Jest
+api_service,16,high,23,high,medium,FastAPI,None,PostgreSQL,AWS,Selenium
+blog_platform,3,medium,13,medium,high,Spring Boot,Svelte,PostgreSQL,Docker,JUnit
+video_platform,4,high,13,medium,low,Spring Boot,Angular,MySQL,AWS,JUnit
+microservices,11,low,8,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+fintech_platform,14,high,2,medium,low,Django,React,SQLite,Kubernetes,Jest
+microservices,2,high,15,medium,high,Flask,Angular,PostgreSQL,Heroku,PyTest
+startup_mvp,15,medium,10,medium,low,Node.js,React,MySQL,Kubernetes,Jest
+booking_system,12,medium,7,medium,medium,FastAPI,React,MySQL,AWS,PyTest
+weather_api,14,high,8,high,low,FastAPI,None,PostgreSQL,Kubernetes,Selenium
+social_network,17,medium,11,high,medium,Django,Angular,PostgreSQL,Kubernetes,Selenium
+ecommerce,3,low,2,low,medium,FastAPI,Vue,SQLite,Heroku,Selenium
+ecommerce,18,medium,18,high,low,FastAPI,React,PostgreSQL,AWS,Selenium
+realtime_app,4,high,15,high,high,Node.js,Svelte,Redis,AWS,Jest
+ecommerce,4,low,4,low,low,Flask,Svelte,MySQL,Heroku,Selenium
+iot_platform,12,low,15,low,medium,Flask,React,MySQL,Heroku,Selenium
+education_portal,20,low,20,low,medium,FastAPI,Angular,SQLite,Heroku,Selenium
+video_platform,13,medium,12,medium,low,Django,React,PostgreSQL,AWS,Selenium
+enterprise_app,20,low,9,high,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+machine_learning_api,12,low,3,high,medium,Flask,None,PostgreSQL,Heroku,JUnit
+notification_service,4,low,1,high,low,Node.js,Svelte,PostgreSQL,Heroku,Jest
+social_network,20,medium,9,high,medium,Flask,React,PostgreSQL,AWS,Selenium
+gaming_backend,14,medium,4,low,medium,Node.js,Angular,Redis,Kubernetes,Jest
+video_platform,7,high,16,high,low,FastAPI,Angular,PostgreSQL,Kubernetes,Selenium
+marketplace_app,8,high,5,low,high,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+streaming_service,6,low,22,low,low,Node.js,Svelte,Redis,Heroku,Jest
+weather_api,5,medium,12,high,low,Django,None,PostgreSQL,AWS,JUnit
+social_network,10,high,17,medium,medium,Flask,React,SQLite,AWS,Selenium
+fintech_platform,7,high,10,low,low,Django,Vue,MySQL,Kubernetes,Jest
+realtime_app,16,high,2,medium,high,Spring Boot,Angular,Redis,AWS,JUnit
+fintech_platform,3,low,21,high,low,Flask,Svelte,PostgreSQL,Heroku,Jest
+enterprise_app,1,low,2,low,low,Flask,Vue,MySQL,Heroku,PyTest
+web_app,5,high,16,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+blog_platform,17,medium,19,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+notification_service,8,medium,6,low,low,Node.js,Svelte,SQLite,Docker,Jest
+ecommerce,11,low,9,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+video_platform,8,high,22,low,medium,FastAPI,Svelte,SQLite,Kubernetes,Selenium
+startup_mvp,15,low,9,medium,medium,FastAPI,React,MySQL,Heroku,PyTest
+booking_system,9,medium,21,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+fintech_platform,11,high,1,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+inventory_system,9,medium,15,low,high,Node.js,React,PostgreSQL,AWS,Jest
+enterprise_app,17,medium,11,medium,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+api_service,17,high,10,high,low,FastAPI,None,PostgreSQL,AWS,Selenium
+marketplace_app,18,low,6,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+ecommerce,14,high,10,low,low,Django,React,MySQL,Kubernetes,Selenium
+chat_application,15,medium,20,low,high,Spring Boot,React,MongoDB,Kubernetes,JUnit
+recommendation_engine,15,low,4,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+social_network,7,low,9,high,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+realtime_app,11,medium,8,low,high,Spring Boot,Angular,MongoDB,Kubernetes,JUnit
+machine_learning_api,18,high,14,high,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+startup_mvp,13,high,9,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+iot_platform,18,medium,5,high,medium,Flask,Angular,PostgreSQL,Kubernetes,Selenium
+weather_api,13,medium,12,medium,low,Flask,React,PostgreSQL,Kubernetes,Jest
+streaming_service,18,high,7,high,medium,Node.js,React,MongoDB,AWS,Jest
+inventory_system,18,low,3,medium,high,Django,Angular,PostgreSQL,Heroku,JUnit
+video_platform,4,high,1,medium,low,Node.js,Angular,PostgreSQL,Heroku,Jest
+weather_api,9,low,12,high,medium,FastAPI,None,PostgreSQL,Heroku,Selenium
+weather_api,7,low,19,low,low,FastAPI,React,MySQL,Heroku,Jest
+enterprise_app,20,high,11,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+booking_system,15,high,3,medium,medium,Spring Boot,React,Redis,Kubernetes,JUnit
+iot_platform,1,high,23,medium,medium,Node.js,Svelte,Redis,Kubernetes,Jest
+healthcare_app,20,medium,12,low,medium,Node.js,React,MySQL,Kubernetes,Jest
+enterprise_app,20,high,10,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+marketplace_app,13,high,6,high,medium,Django,React,PostgreSQL,Kubernetes,Selenium
+content_management,17,medium,6,low,high,Django,React,PostgreSQL,Kubernetes,JUnit
+api_service,13,low,18,low,high,Spring Boot,None,PostgreSQL,Heroku,JUnit
+analytics_tool,9,medium,2,low,medium,Flask,Angular,MySQL,Kubernetes,PyTest
+enterprise_app,15,low,5,high,high,Django,React,PostgreSQL,Heroku,Selenium
+notification_service,12,high,17,medium,medium,Node.js,Angular,SQLite,Kubernetes,Jest
+enterprise_app,12,high,15,medium,medium,FastAPI,Angular,MySQL,Kubernetes,Selenium
+web_app,4,high,9,medium,medium,FastAPI,Svelte,Redis,Kubernetes,PyTest
+healthcare_app,8,low,22,high,high,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+realtime_app,4,medium,6,low,low,Node.js,Angular,Redis,Heroku,Jest
+chat_application,20,low,6,medium,medium,Node.js,Angular,MongoDB,Heroku,Jest
+chat_application,6,high,23,medium,medium,Node.js,Vue,Redis,Docker,Jest
+microservices,14,medium,22,medium,low,Flask,Angular,SQLite,Kubernetes,PyTest
+mobile_api,9,low,17,high,high,Flask,Svelte,PostgreSQL,Heroku,PyTest
+task_manager,2,medium,8,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+streaming_service,18,high,20,high,medium,Node.js,Angular,MongoDB,Kubernetes,Jest
+education_portal,1,medium,6,medium,medium,FastAPI,Vue,Redis,AWS,JUnit
+chat_application,7,high,21,high,low,Node.js,Vue,Redis,AWS,Jest
+booking_system,5,medium,16,low,high,Django,Vue,PostgreSQL,Heroku,Selenium
+microservices,10,medium,21,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+content_management,18,low,17,medium,low,FastAPI,React,MySQL,Heroku,Jest
+enterprise_app,17,medium,2,low,medium,FastAPI,Angular,Redis,Kubernetes,JUnit
+chat_application,2,medium,4,low,medium,Node.js,React,Redis,Docker,Jest
+microservices,20,low,9,medium,low,Flask,React,MySQL,Heroku,PyTest
+education_portal,3,medium,9,low,medium,Flask,Svelte,SQLite,AWS,PyTest
+data_dashboard,16,low,18,low,medium,FastAPI,Angular,MySQL,Heroku,Selenium
+web_app,8,low,20,medium,medium,Flask,Svelte,SQLite,Heroku,JUnit
+data_dashboard,6,medium,16,high,low,Node.js,React,PostgreSQL,AWS,Jest
+web_app,7,high,18,medium,medium,Django,Svelte,MongoDB,Heroku,Jest
+blog_platform,20,low,10,low,low,FastAPI,Angular,MySQL,Heroku,JUnit
+recommendation_engine,18,high,16,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+realtime_app,19,low,19,low,low,Node.js,Angular,Redis,Heroku,Jest
+gaming_backend,14,medium,2,low,medium,Node.js,React,Redis,Kubernetes,Jest
+ecommerce,1,high,24,low,high,Django,Svelte,PostgreSQL,AWS,Selenium
+content_management,14,low,20,low,low,FastAPI,Angular,SQLite,Heroku,JUnit
+education_portal,14,high,12,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+inventory_system,9,high,22,low,high,FastAPI,Angular,PostgreSQL,Kubernetes,Jest
+enterprise_app,13,medium,14,low,medium,Flask,React,MySQL,Kubernetes,Selenium
+startup_mvp,17,low,18,low,low,FastAPI,React,SQLite,Heroku,Selenium
+mobile_api,18,high,16,medium,medium,FastAPI,React,PostgreSQL,Kubernetes,Selenium
+social_network,11,medium,14,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+mobile_api,11,high,22,medium,medium,Spring Boot,React,SQLite,AWS,JUnit
+recommendation_engine,12,high,4,medium,low,Django,Angular,Redis,AWS,Selenium
+booking_system,15,medium,22,medium,low,Spring Boot,Angular,MySQL,Kubernetes,JUnit
+streaming_service,19,high,8,low,medium,Node.js,React,MongoDB,AWS,Jest
+analytics_tool,19,medium,12,high,medium,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+video_platform,6,medium,5,low,low,FastAPI,Svelte,MySQL,Heroku,Selenium
+web_app,19,low,13,high,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+crm_system,7,low,15,low,medium,Flask,Vue,SQLite,Heroku,Selenium
+streaming_service,17,high,22,low,high,Spring Boot,React,Redis,AWS,JUnit
+machine_learning_api,3,high,16,low,low,Flask,None,MongoDB,Docker,PyTest
+streaming_service,20,low,15,high,high,Django,React,Redis,Heroku,PyTest
+gaming_backend,17,medium,16,high,medium,Node.js,React,MongoDB,Kubernetes,Jest
+gaming_backend,7,low,4,high,medium,Node.js,Svelte,Redis,Heroku,Jest
+weather_api,20,medium,7,low,low,Spring Boot,None,SQLite,AWS,JUnit
+healthcare_app,12,medium,16,low,medium,FastAPI,Angular,Redis,AWS,Selenium
+data_dashboard,11,high,17,high,low,Spring Boot,React,PostgreSQL,AWS,JUnit
+startup_mvp,10,high,14,medium,high,Node.js,React,PostgreSQL,AWS,Jest
+web_app,15,high,17,medium,medium,Django,Angular,PostgreSQL,AWS,JUnit
+healthcare_app,10,medium,7,high,medium,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+booking_system,15,medium,3,medium,medium,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+machine_learning_api,13,low,10,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+data_dashboard,16,high,11,medium,high,Django,React,PostgreSQL,Kubernetes,JUnit
+chat_application,15,high,3,low,high,Django,React,Redis,Kubernetes,Jest
+microservices,13,low,3,medium,medium,Flask,Angular,MySQL,Heroku,JUnit
+enterprise_app,19,low,3,high,low,FastAPI,Angular,PostgreSQL,Heroku,Jest
+analytics_tool,3,low,17,high,low,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+mobile_api,15,medium,21,medium,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+video_platform,8,low,10,low,low,Flask,Vue,SQLite,Heroku,Selenium
+blog_platform,2,low,2,medium,high,Flask,Svelte,PostgreSQL,Heroku,JUnit
+enterprise_app,14,low,2,medium,medium,Flask,Angular,MySQL,Heroku,JUnit
+analytics_tool,20,high,7,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+social_network,18,medium,10,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+streaming_service,20,low,6,high,medium,Node.js,React,MongoDB,Heroku,Jest
+startup_mvp,7,high,10,medium,low,Node.js,React,PostgreSQL,Docker,Jest
+api_service,6,high,13,high,high,FastAPI,React,PostgreSQL,AWS,PyTest
+web_app,14,high,10,medium,low,FastAPI,Angular,MongoDB,Kubernetes,Selenium
+api_service,4,medium,7,medium,high,FastAPI,None,PostgreSQL,Docker,Jest
+blog_platform,6,medium,23,low,low,Flask,Svelte,SQLite,Heroku,Selenium
+ecommerce,20,high,7,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+microservices,11,low,15,medium,medium,FastAPI,Angular,MySQL,Heroku,JUnit
+recommendation_engine,4,medium,16,high,high,FastAPI,Angular,PostgreSQL,Docker,Jest
+recommendation_engine,6,high,23,low,low,Spring Boot,React,Redis,Kubernetes,JUnit
+ecommerce,15,medium,12,low,medium,Node.js,React,MongoDB,AWS,Jest
+ecommerce,19,high,3,low,medium,Node.js,React,MongoDB,AWS,Jest
+streaming_service,18,high,14,high,medium,Node.js,React,Redis,Kubernetes,Jest
+microservices,14,low,2,medium,low,FastAPI,Angular,MySQL,Heroku,Selenium
+education_portal,3,medium,12,medium,medium,Spring Boot,Angular,MySQL,Kubernetes,JUnit
+mobile_api,18,high,12,low,low,Django,React,Redis,AWS,Jest
+data_dashboard,11,medium,23,medium,high,Django,Angular,PostgreSQL,Kubernetes,Jest
+microservices,19,high,18,high,medium,Flask,Angular,PostgreSQL,Kubernetes,Selenium
+chat_application,7,medium,21,high,high,Node.js,Angular,MongoDB,Docker,Jest
+marketplace_app,2,high,21,low,medium,FastAPI,Angular,Redis,Heroku,Selenium
+booking_system,1,low,3,low,low,Flask,Svelte,MySQL,Heroku,Selenium
+blog_platform,6,low,16,high,low,Flask,Svelte,PostgreSQL,Heroku,JUnit
+social_network,16,low,12,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+video_platform,16,low,7,low,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+video_platform,10,low,12,medium,low,Flask,Vue,SQLite,Heroku,Selenium
+chat_application,18,low,9,low,low,Node.js,React,MongoDB,Heroku,Jest
+streaming_service,19,high,12,low,medium,Node.js,React,Redis,Kubernetes,Jest
+chat_application,8,low,2,medium,medium,Node.js,Svelte,MongoDB,Heroku,Jest
+healthcare_app,1,medium,24,high,high,Django,Vue,PostgreSQL,Docker,Selenium
+gaming_backend,16,high,9,low,high,Django,Angular,MongoDB,AWS,Jest
+marketplace_app,19,medium,17,medium,low,Django,Angular,SQLite,AWS,Selenium
+content_management,10,high,23,high,low,FastAPI,Svelte,PostgreSQL,Kubernetes,Selenium
+healthcare_app,3,low,7,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+iot_platform,6,high,14,low,high,Flask,React,PostgreSQL,Kubernetes,JUnit
+social_network,8,low,21,low,low,Flask,Vue,MySQL,Heroku,Selenium
+ecommerce,4,medium,10,low,low,Spring Boot,Vue,MySQL,Heroku,JUnit
+education_portal,18,high,21,medium,low,Flask,Angular,MySQL,Kubernetes,JUnit
+booking_system,8,medium,3,high,high,Flask,React,PostgreSQL,Heroku,JUnit
+fintech_platform,8,medium,12,low,high,Flask,Vue,PostgreSQL,AWS,JUnit
+api_service,11,medium,15,medium,medium,Flask,React,SQLite,AWS,PyTest
+video_platform,11,medium,12,low,medium,Spring Boot,Angular,SQLite,AWS,JUnit
+marketplace_app,10,high,22,medium,medium,Spring Boot,Angular,MySQL,Kubernetes,JUnit
+chat_application,4,high,23,medium,medium,Node.js,Vue,MongoDB,Docker,Jest
+healthcare_app,8,high,15,high,high,Django,React,PostgreSQL,Kubernetes,Selenium
+realtime_app,10,medium,9,low,medium,Node.js,Angular,MongoDB,AWS,Jest
+notification_service,14,high,9,medium,high,Django,React,PostgreSQL,Kubernetes,Jest
+blog_platform,7,high,6,high,low,Django,Angular,PostgreSQL,Kubernetes,Jest
+task_manager,3,medium,23,low,low,Node.js,React,Redis,Heroku,Jest
+ecommerce,16,low,12,low,high,Django,Angular,PostgreSQL,Heroku,Selenium
+microservices,16,low,24,low,low,FastAPI,Angular,SQLite,Heroku,PyTest
+content_management,19,medium,17,high,high,Django,React,PostgreSQL,Kubernetes,Jest
+crm_system,11,high,24,medium,medium,FastAPI,Angular,MongoDB,Kubernetes,PyTest
+mobile_api,6,high,21,low,low,Spring Boot,Angular,MongoDB,Docker,JUnit
+fintech_platform,19,medium,14,high,low,Django,React,PostgreSQL,AWS,Jest
+inventory_system,12,low,3,medium,low,Flask,React,SQLite,Heroku,JUnit
+recommendation_engine,2,low,6,low,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+video_platform,7,low,11,high,medium,Flask,Svelte,PostgreSQL,Heroku,Selenium
+data_dashboard,16,low,20,medium,low,Flask,React,MySQL,Heroku,Jest
+inventory_system,4,medium,16,medium,high,Spring Boot,Angular,PostgreSQL,Docker,JUnit
+api_service,5,low,2,medium,low,Flask,None,MySQL,Heroku,PyTest
+realtime_app,1,high,3,high,medium,Node.js,React,MongoDB,AWS,Jest
+enterprise_app,12,medium,12,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+weather_api,12,medium,16,low,high,Spring Boot,None,PostgreSQL,Kubernetes,JUnit
+video_platform,6,high,15,low,low,Django,React,SQLite,Heroku,Selenium
+inventory_system,16,medium,6,medium,high,Django,React,PostgreSQL,AWS,Selenium
+api_service,13,medium,14,low,high,Spring Boot,None,PostgreSQL,AWS,JUnit
+task_manager,15,low,13,high,medium,FastAPI,Angular,PostgreSQL,Heroku,JUnit
+gaming_backend,8,low,12,low,low,Node.js,Vue,MongoDB,Heroku,Jest
+social_network,15,low,11,high,low,Flask,React,PostgreSQL,Heroku,Selenium
+social_network,14,low,2,low,low,Flask,React,SQLite,Heroku,Selenium
+mobile_api,16,medium,4,high,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+realtime_app,3,low,18,high,high,Node.js,Svelte,MongoDB,Heroku,Jest
+iot_platform,12,medium,2,low,low,Node.js,Angular,Redis,Kubernetes,Jest
+healthcare_app,3,high,16,medium,medium,Node.js,Vue,MongoDB,Kubernetes,Jest
+data_dashboard,3,high,19,low,low,FastAPI,Angular,PostgreSQL,Kubernetes,JUnit
+video_platform,5,high,8,medium,low,Node.js,Vue,MongoDB,Docker,Jest
+realtime_app,2,low,23,high,low,Node.js,Svelte,MongoDB,Heroku,Jest
+ecommerce,20,medium,2,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+web_app,14,medium,16,low,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+microservices,10,low,12,medium,high,FastAPI,Svelte,PostgreSQL,Heroku,PyTest
+analytics_tool,14,high,16,high,high,Django,Angular,PostgreSQL,Kubernetes,JUnit
+recommendation_engine,11,low,4,high,low,Flask,Angular,PostgreSQL,Heroku,Selenium
+healthcare_app,12,high,3,low,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+data_dashboard,8,low,16,medium,high,Flask,Svelte,PostgreSQL,Heroku,Jest
+realtime_app,4,medium,14,low,medium,Node.js,Svelte,MongoDB,Heroku,Jest
+streaming_service,9,low,1,low,medium,Node.js,Vue,Redis,Heroku,Jest
+gaming_backend,6,low,11,high,high,Node.js,Svelte,MongoDB,Heroku,Jest
+api_service,1,high,6,high,medium,Flask,None,PostgreSQL,Kubernetes,Jest
+mobile_api,9,high,1,low,high,Django,Vue,PostgreSQL,AWS,JUnit
+education_portal,18,high,17,low,high,Django,React,PostgreSQL,AWS,JUnit
+ecommerce,14,high,6,low,medium,Django,Angular,SQLite,Kubernetes,Selenium
+task_manager,1,medium,2,high,medium,Flask,Svelte,PostgreSQL,Docker,Selenium
+realtime_app,6,low,20,medium,low,Node.js,Svelte,Redis,Heroku,Jest
+healthcare_app,12,low,21,high,low,FastAPI,React,PostgreSQL,Heroku,Selenium
+web_app,1,medium,15,low,medium,Node.js,Vue,MySQL,AWS,Jest
+api_service,13,medium,15,low,low,FastAPI,React,PostgreSQL,Kubernetes,Jest
+marketplace_app,17,low,5,low,medium,FastAPI,React,SQLite,Heroku,Selenium
+recommendation_engine,3,low,8,low,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+streaming_service,11,high,14,high,low,Node.js,Angular,MongoDB,Kubernetes,Jest
+ecommerce,20,low,21,low,low,Flask,Angular,MySQL,Heroku,Selenium
+weather_api,2,medium,14,low,low,FastAPI,React,Redis,Docker,Selenium
+crm_system,10,medium,17,high,high,Flask,Vue,PostgreSQL,AWS,Selenium
+mobile_api,8,low,8,medium,medium,FastAPI,Vue,MySQL,Heroku,PyTest
+blog_platform,7,high,20,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+enterprise_app,1,high,19,high,high,FastAPI,Vue,PostgreSQL,AWS,JUnit
+iot_platform,8,high,9,medium,low,Flask,Angular,MongoDB,Heroku,PyTest
+microservices,16,low,14,low,medium,FastAPI,Angular,SQLite,Heroku,PyTest
+weather_api,17,medium,6,high,high,Django,React,PostgreSQL,AWS,JUnit
+content_management,7,high,13,low,medium,Node.js,React,Redis,Kubernetes,Jest
+chat_application,8,low,12,low,medium,Node.js,Vue,Redis,Heroku,Jest
+analytics_tool,13,high,16,low,high,Django,React,PostgreSQL,AWS,PyTest
+chat_application,10,low,13,medium,low,Node.js,Svelte,MongoDB,Heroku,Jest
+ecommerce,14,low,19,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+video_platform,14,low,21,high,low,Flask,React,PostgreSQL,Heroku,Selenium
+healthcare_app,7,medium,16,high,high,Django,Angular,PostgreSQL,AWS,Selenium
+weather_api,7,high,14,medium,low,Spring Boot,None,MySQL,Heroku,JUnit
+gaming_backend,10,low,24,low,low,Node.js,Vue,MongoDB,Heroku,Jest
+enterprise_app,9,high,9,high,high,Django,React,PostgreSQL,Kubernetes,Jest
+inventory_system,10,high,24,high,high,FastAPI,React,PostgreSQL,AWS,Jest
+recommendation_engine,14,low,7,low,low,Flask,React,MySQL,Heroku,Selenium
+data_dashboard,19,low,5,medium,high,Spring Boot,Angular,PostgreSQL,Heroku,JUnit
+inventory_system,16,medium,13,medium,low,Django,Angular,PostgreSQL,AWS,PyTest
+weather_api,18,low,20,medium,low,FastAPI,None,SQLite,Heroku,Jest
+notification_service,11,low,16,medium,medium,Node.js,React,SQLite,Heroku,Jest
+ecommerce,6,medium,24,medium,low,Node.js,Svelte,SQLite,Kubernetes,Jest
+fintech_platform,12,high,19,low,low,Flask,Angular,MongoDB,AWS,PyTest
+recommendation_engine,13,low,1,low,low,Flask,React,SQLite,Heroku,Jest
+analytics_tool,20,low,12,high,low,FastAPI,Angular,PostgreSQL,Heroku,PyTest
+inventory_system,2,low,22,high,medium,Flask,Svelte,PostgreSQL,Heroku,Selenium
+video_platform,5,high,11,medium,medium,Django,Vue,PostgreSQL,AWS,Selenium
+iot_platform,7,medium,16,high,medium,Flask,React,PostgreSQL,Docker,PyTest
+content_management,8,low,13,medium,high,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+ecommerce,11,medium,17,high,low,Flask,Angular,PostgreSQL,Kubernetes,Selenium
+enterprise_app,14,high,15,low,high,Spring Boot,React,PostgreSQL,Kubernetes,JUnit
+startup_mvp,11,low,6,high,medium,Flask,React,PostgreSQL,Heroku,Jest
+marketplace_app,2,low,18,low,high,Flask,Vue,PostgreSQL,Heroku,Selenium
+iot_platform,9,medium,5,medium,low,Node.js,Vue,Redis,AWS,Jest
+microservices,10,low,20,medium,high,FastAPI,Vue,PostgreSQL,Heroku,JUnit
+mobile_api,14,high,21,low,medium,Django,Angular,Redis,AWS,JUnit
+content_management,10,low,22,high,low,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+blog_platform,18,high,2,medium,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+booking_system,4,medium,22,medium,low,Spring Boot,Svelte,PostgreSQL,AWS,JUnit
+api_service,2,high,18,high,high,FastAPI,None,PostgreSQL,AWS,JUnit
+video_platform,15,low,7,medium,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+booking_system,1,low,16,low,low,FastAPI,Svelte,MySQL,Heroku,PyTest
+analytics_tool,12,low,24,low,high,Django,React,PostgreSQL,Heroku,Selenium
+education_portal,6,medium,16,high,high,Django,Angular,PostgreSQL,Docker,JUnit
+data_dashboard,13,high,5,medium,medium,Node.js,Angular,MongoDB,AWS,Jest
+task_manager,6,low,11,medium,low,FastAPI,Svelte,MySQL,Heroku,JUnit
+social_network,11,low,2,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+startup_mvp,20,medium,12,medium,high,Django,Angular,PostgreSQL,AWS,Selenium
+microservices,6,low,10,medium,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+iot_platform,19,low,18,low,low,FastAPI,Angular,MySQL,Heroku,PyTest
+enterprise_app,11,low,3,high,low,FastAPI,React,PostgreSQL,Heroku,JUnit
+crm_system,12,low,3,high,high,Django,Angular,PostgreSQL,Heroku,JUnit
+api_service,4,high,4,medium,low,Flask,React,MySQL,Kubernetes,Selenium
+crm_system,5,medium,1,low,low,Flask,Angular,MySQL,AWS,JUnit
+education_portal,3,high,17,high,high,FastAPI,Svelte,PostgreSQL,AWS,Jest
+social_network,4,medium,24,high,medium,Django,React,PostgreSQL,AWS,Selenium
+notification_service,8,low,23,medium,low,Node.js,Vue,MySQL,Heroku,Jest
+social_network,1,medium,19,low,medium,Flask,Vue,PostgreSQL,Heroku,Selenium
+machine_learning_api,20,high,5,low,medium,Flask,React,SQLite,Kubernetes,Jest
+realtime_app,13,high,6,low,high,Django,React,Redis,AWS,Jest
+machine_learning_api,19,high,18,medium,medium,FastAPI,React,MongoDB,Kubernetes,Selenium
+social_network,19,medium,23,high,medium,Django,Angular,PostgreSQL,AWS,Selenium
+healthcare_app,9,low,6,high,medium,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+healthcare_app,2,medium,2,high,low,FastAPI,Angular,PostgreSQL,Docker,Selenium
+web_app,10,medium,5,low,high,Node.js,React,PostgreSQL,AWS,Jest
+data_dashboard,9,low,16,high,medium,FastAPI,Svelte,PostgreSQL,Heroku,Selenium
+mobile_api,2,high,20,high,low,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+task_manager,8,medium,20,medium,medium,FastAPI,Vue,MySQL,Heroku,JUnit
+streaming_service,4,medium,3,high,medium,Node.js,Angular,MongoDB,Docker,Jest
+recommendation_engine,10,medium,15,high,low,FastAPI,Angular,PostgreSQL,AWS,Selenium
+realtime_app,10,low,24,high,medium,Node.js,Svelte,MongoDB,Heroku,Jest
+api_service,15,low,8,low,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+ecommerce,16,medium,9,medium,medium,Node.js,Angular,Redis,Kubernetes,Jest
+web_app,13,high,9,low,medium,Django,Angular,MySQL,AWS,Selenium
+video_platform,8,medium,15,high,medium,Node.js,React,PostgreSQL,AWS,Jest
+notification_service,1,high,6,high,high,Node.js,Vue,PostgreSQL,Kubernetes,Jest
+gaming_backend,14,high,16,low,medium,Node.js,Angular,Redis,Kubernetes,Jest
+realtime_app,2,high,8,medium,low,Node.js,Angular,MongoDB,AWS,Jest
+blog_platform,1,high,8,high,low,Django,Svelte,PostgreSQL,Kubernetes,Jest
+microservices,1,low,17,medium,low,Flask,Vue,MySQL,Heroku,JUnit
+analytics_tool,2,low,12,high,high,Flask,Vue,PostgreSQL,Heroku,Jest
+iot_platform,17,low,5,low,medium,Flask,React,SQLite,Heroku,JUnit
+task_manager,12,low,4,high,medium,Flask,Angular,PostgreSQL,Heroku,Selenium
+social_network,9,low,14,medium,low,Flask,Vue,SQLite,Heroku,Selenium
+ecommerce,7,high,18,medium,medium,Node.js,Svelte,Redis,Docker,Jest
+fintech_platform,7,high,5,low,medium,Spring Boot,React,Redis,Kubernetes,JUnit
+startup_mvp,19,high,17,low,medium,FastAPI,Angular,SQLite,AWS,Jest
+education_portal,19,low,24,high,low,FastAPI,Angular,PostgreSQL,Heroku,PyTest
+iot_platform,19,medium,5,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+notification_service,18,low,2,high,high,Django,React,PostgreSQL,Heroku,JUnit
+web_app,11,low,2,high,high,Spring Boot,React,PostgreSQL,Heroku,JUnit
+marketplace_app,17,medium,7,high,low,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+inventory_system,7,medium,22,medium,high,FastAPI,Svelte,PostgreSQL,Kubernetes,Selenium
+chat_application,8,medium,16,low,high,Node.js,Angular,MongoDB,Docker,Jest
+content_management,4,low,13,low,high,Flask,Svelte,PostgreSQL,Heroku,Selenium
+notification_service,12,medium,7,high,high,Spring Boot,Angular,PostgreSQL,Kubernetes,JUnit
+enterprise_app,9,medium,13,low,low,Flask,Vue,MySQL,AWS,Selenium
+streaming_service,17,medium,15,high,low,Node.js,React,MongoDB,AWS,Jest
+iot_platform,5,low,24,low,medium,FastAPI,Svelte,MySQL,Heroku,Selenium
+machine_learning_api,13,low,5,medium,medium,Flask,None,MySQL,Heroku,JUnit
+data_dashboard,12,medium,16,low,low,Node.js,React,MongoDB,Kubernetes,Jest
+social_network,16,low,9,medium,low,FastAPI,Angular,SQLite,Heroku,Selenium
+machine_learning_api,14,medium,3,high,high,Spring Boot,React,PostgreSQL,AWS,JUnit
+gaming_backend,5,high,18,medium,high,Node.js,React,Redis,Kubernetes,Jest
+enterprise_app,4,low,19,low,medium,FastAPI,Svelte,SQLite,Heroku,PyTest
+gaming_backend,7,medium,13,medium,medium,Node.js,Vue,Redis,Heroku,Jest
+gaming_backend,1,medium,22,low,high,Node.js,Vue,MongoDB,Heroku,Jest
+mobile_api,6,low,11,medium,medium,FastAPI,Vue,MySQL,Heroku,Jest
+mobile_api,2,medium,17,low,high,Django,Angular,PostgreSQL,AWS,PyTest
+education_portal,4,low,12,medium,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+blog_platform,14,medium,9,high,low,Django,React,PostgreSQL,AWS,JUnit
+crm_system,20,high,6,high,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+content_management,7,low,19,low,high,FastAPI,Svelte,PostgreSQL,Heroku,JUnit
+fintech_platform,15,low,18,low,medium,Flask,Angular,MySQL,Heroku,Selenium
+weather_api,4,high,4,high,medium,FastAPI,None,PostgreSQL,Kubernetes,PyTest
+enterprise_app,20,medium,7,low,high,Django,Angular,PostgreSQL,AWS,Selenium
+task_manager,18,high,13,medium,low,Flask,Angular,MongoDB,Kubernetes,PyTest
+crm_system,9,medium,2,medium,high,Django,Svelte,PostgreSQL,AWS,Jest
+weather_api,8,high,12,medium,medium,Django,None,SQLite,Docker,JUnit
+data_dashboard,1,high,18,low,low,Flask,Angular,MongoDB,Heroku,PyTest
+startup_mvp,18,high,20,high,medium,Django,Angular,PostgreSQL,AWS,Selenium
+streaming_service,8,high,5,high,low,Node.js,Vue,Redis,AWS,Jest
+streaming_service,2,high,15,low,low,Node.js,Svelte,Redis,Kubernetes,Jest
+chat_application,12,high,19,low,high,Django,React,Redis,AWS,Jest
+realtime_app,18,low,20,high,low,Node.js,React,Redis,Heroku,Jest
+iot_platform,19,low,6,low,medium,Flask,React,MySQL,Heroku,JUnit
+inventory_system,19,high,5,low,low,FastAPI,React,PostgreSQL,AWS,Selenium
+healthcare_app,17,high,13,low,high,Spring Boot,Angular,PostgreSQL,AWS,JUnit
+education_portal,13,low,10,medium,medium,Flask,Angular,SQLite,Heroku,Selenium
+task_manager,9,high,4,medium,low,Spring Boot,Vue,PostgreSQL,Kubernetes,JUnit
+iot_platform,1,high,4,medium,high,FastAPI,React,PostgreSQL,AWS,JUnit
+recommendation_engine,12,low,4,medium,medium,FastAPI,Angular,SQLite,Heroku,Jest
+machine_learning_api,15,high,22,high,low,FastAPI,React,PostgreSQL,AWS,JUnit
+booking_system,20,low,23,high,medium,Flask,React,PostgreSQL,Heroku,JUnit
+startup_mvp,16,medium,4,high,high,Django,React,PostgreSQL,AWS,PyTest
+crm_system,13,high,24,high,medium,FastAPI,Angular,PostgreSQL,AWS,JUnit
+inventory_system,5,high,12,medium,medium,Flask,Angular,MySQL,Kubernetes,PyTest
+recommendation_engine,7,low,21,high,high,FastAPI,Vue,PostgreSQL,Heroku,PyTest
+weather_api,6,high,6,low,high,Spring Boot,None,PostgreSQL,AWS,JUnit
+analytics_tool,3,high,24,high,low,FastAPI,React,PostgreSQL,AWS,JUnit
+enterprise_app,5,low,3,medium,medium,Flask,Vue,MySQL,Heroku,Jest
+enterprise_app,4,low,6,low,medium,Flask,Vue,SQLite,Heroku,Selenium
+marketplace_app,20,low,5,high,medium,Flask,React,PostgreSQL,Heroku,Selenium
+healthcare_app,6,medium,11,high,low,Node.js,Angular,PostgreSQL,Heroku,Jest
+video_platform,16,high,5,low,low,Django,Angular,SQLite,AWS,Selenium
+enterprise_app,7,medium,19,high,low,Node.js,Svelte,PostgreSQL,Heroku,Jest
+booking_system,5,high,24,low,high,Django,Svelte,PostgreSQL,Heroku,Jest
+education_portal,5,high,20,low,medium,Flask,React,PostgreSQL,Kubernetes,PyTest
+startup_mvp,20,medium,2,medium,medium,Spring Boot,Angular,MySQL,Kubernetes,JUnit
+notification_service,15,low,10,low,medium,Node.js,Angular,SQLite,Heroku,Jest
+data_dashboard,15,medium,13,low,low,FastAPI,React,PostgreSQL,AWS,JUnit
+marketplace_app,13,low,23,medium,medium,Flask,Angular,MySQL,Heroku,Selenium
+blog_platform,3,high,5,medium,medium,Flask,Angular,SQLite,AWS,JUnit
+realtime_app,7,low,3,medium,low,Node.js,Vue,MongoDB,Heroku,Jest
+enterprise_app,13,high,13,medium,low,Django,Angular,PostgreSQL,AWS,JUnit
+machine_learning_api,11,medium,20,low,high,Django,None,PostgreSQL,AWS,JUnit
+social_network,10,low,22,high,high,FastAPI,Vue,PostgreSQL,Heroku,Selenium
+data_dashboard,7,medium,22,medium,medium,FastAPI,React,SQLite,Docker,Selenium
+fintech_platform,2,low,1,high,high,Flask,Svelte,PostgreSQL,Heroku,PyTest
+notification_service,15,low,21,low,medium,Node.js,Angular,MySQL,Heroku,Jest
+mobile_api,8,medium,8,medium,high,Node.js,Angular,PostgreSQL,Kubernetes,Jest
+fintech_platform,14,high,15,low,low,FastAPI,Angular,MongoDB,Kubernetes,Selenium

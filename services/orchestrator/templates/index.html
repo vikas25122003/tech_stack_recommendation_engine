@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Stack Recommendation System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+            font-size: 1.05em;
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        button {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+        
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .loading.active {
+            display: block;
+        }
+        
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        
+        .info-box h3 {
+            color: #1976D2;
+            margin-bottom: 10px;
+        }
+        
+        .info-box ul {
+            margin-left: 20px;
+        }
+        
+        .info-box li {
+            margin: 5px 0;
+            color: #555;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Tech Stack Recommender</h1>
+        <p class="subtitle">AI-Powered Technology Stack Recommendation System</p>
+        
+        <form id="projectForm">
+            <div class="form-group">
+                <label for="project_type">Project Type:</label>
+                <select id="project_type" name="project_type" required>
+                    <option value="web_app">Web Application</option>
+                    <option value="mobile_api">Mobile API</option>
+                    <option value="api_service">API Service</option>
+                    <option value="enterprise_app">Enterprise Application</option>
+                    <option value="ecommerce">E-Commerce Platform</option>
+                    <option value="data_dashboard">Data Dashboard</option>
+                    <option value="realtime_app">Real-time Application</option>
+                    <option value="microservices">Microservices</option>
+                    <option value="blog_platform">Blog Platform</option>
+                    <option value="startup_mvp">Startup MVP</option>
+                </select>
+            </div>
+            
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="team_size">Team Size:</label>
+                    <input type="number" id="team_size" name="team_size" min="1" max="100" value="5" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="timeline">Timeline (months):</label>
+                    <input type="number" id="timeline" name="timeline" min="1" max="24" value="6" required>
+                </div>
+            </div>
+            
+            <div class="grid-2">
+                <div class="form-group">
+                    <label for="budget">Budget:</label>
+                    <select id="budget" name="budget" required>
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="scalability_need">Scalability Need:</label>
+                    <select id="scalability_need" name="scalability_need" required>
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="security_level">Security Level:</label>
+                <select id="security_level" name="security_level" required>
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+            
+            <div class="button-group">
+                <button type="submit" class="btn-primary">Get Recommendation</button>
+                <button type="reset" class="btn-secondary">Reset Form</button>
+            </div>
+        </form>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p style="margin-top: 15px; color: #667eea; font-weight: 600;">Analyzing your requirements...</p>
+        </div>
+        
+        <div class="info-box">
+            <h3>🤖 AI-Powered System Features:</h3>
+            <ul>
+                <li><strong>Prolog:</strong> Rule-based logical reasoning for tech compatibility</li>
+                <li><strong>Machine Learning:</strong> Decision Trees, K-Means Clustering, Linear Regression</li>
+                <li><strong>Reinforcement Learning:</strong> Q-Learning agent that learns from feedback</li>
+                <li><strong>Microservices:</strong> Distributed architecture with REST APIs</li>
+                <li><strong>Docker:</strong> Containerized deployment for portability</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        document.getElementById('projectForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Show loading
+            document.getElementById('loading').classList.add('active');
+            
+            // Get form data
+            const formData = new FormData(e.target);
+            const data = Object.fromEntries(formData);
+            
+            // Convert numeric fields
+            data.team_size = parseInt(data.team_size);
+            data.timeline = parseInt(data.timeline);
+            
+            try {
+                const response = await fetch('/recommend', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                // Store result in sessionStorage
+                sessionStorage.setItem('recommendation', JSON.stringify(result));
+                
+                // Redirect to results page
+                window.location.href = '/results';
+                
+            } catch (error) {
+                alert('Error getting recommendation: ' + error.message);
+                document.getElementById('loading').classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
